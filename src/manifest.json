@@ -1,0 +1,17 @@
+{
+  "name": "铣算 CNC",
+  "appid": "__UNI__C3C2026",
+  "description": "三轴铣削工时与材料估算",
+  "versionName": "0.1.0",
+  "versionCode": "10",
+  "vueVersion": "3",
+  "transformPx": false,
+  "uniStatistics": { "enable": false },
+  "mp-weixin": {
+    "appid": "touristappid",
+    "setting": { "urlCheck": false, "es6": true, "minified": true },
+    "usingComponents": true,
+    "requiredPrivateInfos": []
+  },
+  "h5": { "title": "铣算 CNC · 智能报价", "router": { "mode": "hash" } }
+}

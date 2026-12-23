@@ -1,0 +1,922 @@
+{
+  "note": "千问法兰安装板示例图。立式加工中心模拟运行 180 小时，有效 160 小时，四项费用共 21600 元。未使用真实工厂账单。",
+  "record": {
+    "actualHours": 180,
+    "effectiveHours": 160,
+    "actualCosts": {
+      "depreciation": 7200,
+      "labor": 9600,
+      "electricity": 3600,
+      "maintenance": 1200
+    }
+  },
+  "measurement": {
+    "machineType": "vmc",
+    "machineName": "立式加工中心",
+    "actualHours": 180,
+    "effectiveHours": 160,
+    "actualCost": 21600,
+    "actualCosts": {
+      "depreciation": 7200,
+      "labor": 9600,
+      "electricity": 3600,
+      "maintenance": 1200
+    },
+    "estimatedCost": 19200,
+    "ratePerHour": 135,
+    "samples": 1
+  },
+  "rules": [
+    {
+      "machineType": "vmc",
+      "samples": 1,
+      "actualHours": 180,
+      "effectiveHours": 160,
+      "actualCost": 21600,
+      "actualCosts": {
+        "depreciation": 7200,
+        "labor": 9600,
+        "electricity": 3600,
+        "maintenance": 1200,
+        "unallocated": 0
+      }
+    }
+  ],
+  "before": {
+    "quantity": 10,
+    "totalMin": 230.4435461934,
+    "machineCost": {
+      "machineType": "vmc",
+      "machineName": "立式加工中心",
+      "source": "budget",
+      "budget": {
+        "depreciation": 6000,
+        "labor": 9000,
+        "electricity": 3000,
+        "maintenance": 1200,
+        "effectiveHours": 160
+      },
+      "budgetCost": 19200,
+      "budgetRate": 120,
+      "ratePerHour": 120,
+      "samples": 0
+    },
+    "cost": {
+      "material": 220.49,
+      "machining": 460.89,
+      "finish": 86.4,
+      "wear": 62.99,
+      "markup": 166.15,
+      "subtotal": 830.77,
+      "total": 996.92,
+      "unit": 99.69
+    }
+  },
+  "after": {
+    "quantity": 10,
+    "totalMin": 230.4435461934,
+    "machineCost": {
+      "machineType": "vmc",
+      "machineName": "立式加工中心",
+      "source": "actual",
+      "budget": {
+        "depreciation": 6000,
+        "labor": 9000,
+        "electricity": 3000,
+        "maintenance": 1200,
+        "effectiveHours": 160
+      },
+      "budgetCost": 19200,
+      "budgetRate": 120,
+      "ratePerHour": 135,
+      "samples": 1,
+      "actualHours": 180,
+      "effectiveHours": 160,
+      "actualCost": 21600,
+      "actualCosts": {
+        "depreciation": 7200,
+        "labor": 9600,
+        "electricity": 3600,
+        "maintenance": 1200,
+        "unallocated": 0
+      }
+    },
+    "cost": {
+      "material": 220.49,
+      "machining": 518.5,
+      "finish": 86.4,
+      "wear": 62.99,
+      "markup": 177.68,
+      "subtotal": 888.38,
+      "total": 1066.06,
+      "unit": 106.61
+    }
+  },
+  "smallBatch": {
+    "before": {
+      "quantity": 2,
+      "totalMin": 87.5287092387,
+      "machineCost": {
+        "machineType": "vmc",
+        "machineName": "立式加工中心",
+        "source": "budget",
+        "budget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "budgetCost": 19200,
+        "budgetRate": 120,
+        "ratePerHour": 120,
+        "samples": 0
+      },
+      "cost": {
+        "material": 44.1,
+        "machining": 175.06,
+        "finish": 60,
+        "wear": 12.6,
+        "markup": 58.35,
+        "subtotal": 291.76,
+        "total": 350.11,
+        "unit": 175.06
+      }
+    },
+    "after": {
+      "quantity": 2,
+      "totalMin": 87.5287092387,
+      "machineCost": {
+        "machineType": "vmc",
+        "machineName": "立式加工中心",
+        "source": "actual",
+        "budget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "budgetCost": 19200,
+        "budgetRate": 120,
+        "ratePerHour": 135,
+        "samples": 1,
+        "actualHours": 180,
+        "effectiveHours": 160,
+        "actualCost": 21600,
+        "actualCosts": {
+          "depreciation": 7200,
+          "labor": 9600,
+          "electricity": 3600,
+          "maintenance": 1200,
+          "unallocated": 0
+        }
+      },
+      "cost": {
+        "material": 44.1,
+        "machining": 196.94,
+        "finish": 60,
+        "wear": 12.6,
+        "markup": 62.73,
+        "subtotal": 313.64,
+        "total": 376.37,
+        "unit": 188.19
+      }
+    }
+  },
+  "largeBatch": {
+    "before": {
+      "quantity": 20,
+      "totalMin": 409.0870923869,
+      "machineCost": {
+        "machineType": "vmc",
+        "machineName": "立式加工中心",
+        "source": "budget",
+        "budget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "budgetCost": 19200,
+        "budgetRate": 120,
+        "ratePerHour": 120,
+        "samples": 0
+      },
+      "cost": {
+        "material": 440.97,
+        "machining": 818.17,
+        "finish": 172.8,
+        "wear": 125.97,
+        "markup": 311.58,
+        "subtotal": 1557.91,
+        "total": 1869.49,
+        "unit": 93.47
+      }
+    },
+    "after": {
+      "quantity": 20,
+      "totalMin": 409.0870923869,
+      "machineCost": {
+        "machineType": "vmc",
+        "machineName": "立式加工中心",
+        "source": "actual",
+        "budget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "budgetCost": 19200,
+        "budgetRate": 120,
+        "ratePerHour": 135,
+        "samples": 1,
+        "actualHours": 180,
+        "effectiveHours": 160,
+        "actualCost": 21600,
+        "actualCosts": {
+          "depreciation": 7200,
+          "labor": 9600,
+          "electricity": 3600,
+          "maintenance": 1200,
+          "unallocated": 0
+        }
+      },
+      "cost": {
+        "material": 440.97,
+        "machining": 920.45,
+        "finish": 172.8,
+        "wear": 125.97,
+        "markup": 332.04,
+        "subtotal": 1660.19,
+        "total": 1992.23,
+        "unit": 99.61
+      }
+    }
+  },
+  "reprogram": {
+    "source": "qwen",
+    "quote": {
+      "part": {
+        "name": "法兰安装板",
+        "material": "al6061",
+        "precision": "standard",
+        "finish": "anodize",
+        "length": 120,
+        "width": 80,
+        "height": 24,
+        "quantity": 10,
+        "removalPct": 24,
+        "holes": 5,
+        "setups": 2,
+        "allowance": 2,
+        "pricePerKg": 28,
+        "ratePerHour": 135,
+        "markupPct": 20,
+        "wearRules": [],
+        "machineType": "vmc",
+        "machineMode": "auto",
+        "machineBudget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "machineRule": {
+          "machineType": "vmc",
+          "samples": 1,
+          "actualHours": 180,
+          "effectiveHours": 160,
+          "actualCost": 21600,
+          "actualCosts": {
+            "depreciation": 7200,
+            "labor": 9600,
+            "electricity": 3600,
+            "maintenance": 1200,
+            "unallocated": 0
+          }
+        }
+      },
+      "stock": {
+        "length": 124,
+        "width": 84,
+        "height": 28,
+        "weightKg": 0.7874496,
+        "netWeightKg": 0.4727808,
+        "removedCm3": 116.544
+      },
+      "programming": {
+        "complexity": "medium",
+        "operationCount": 13,
+        "setups": 2,
+        "precision": "standard",
+        "complexityName": "中等",
+        "precisionName": "标准",
+        "precisionFactor": 1,
+        "estimatedCount": false,
+        "baseMin": 27.8,
+        "factor": 1,
+        "samples": 0,
+        "minutes": 27.8
+      },
+      "operations": [
+        {
+          "kind": "roughing",
+          "setup": 1,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 24,
+            "direction": "length",
+            "layers": 2,
+            "passesPerLayer": 3,
+            "passes": 6,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceRough",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 1.2,
+            "stockMm": 1.7
+          },
+          "lengthMm": 984,
+          "feedMmMin": 800,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 1.23,
+          "totalMin": 1.43
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 20,
+            "direction": "length",
+            "layers": 1,
+            "passesPerLayer": 4,
+            "passes": 4,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceFinish",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 0.4,
+            "stockMm": 0.3
+          },
+          "lengthMm": 656,
+          "feedMmMin": 500,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 1.312,
+          "totalMin": 1.4453333333
+        },
+        {
+          "kind": "roughing",
+          "setup": 1,
+          "geometry": {
+            "mode": "profile",
+            "radiusMm": 12,
+            "finishAllowanceMm": 0.3,
+            "toolDiameterMm": 12,
+            "stepdownMm": 9,
+            "stepoverMm": 1.2,
+            "radialStockMm": 1.7,
+            "layers": 3,
+            "passesPerLayer": 2,
+            "passes": 6,
+            "perimeterMm": 379.398224,
+            "layerLengthMm": 841.106175
+          },
+          "match": {
+            "operation": "profileRough",
+            "diameterMm": 12,
+            "mode": "exact",
+            "requestedMm": 12,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 2523.318525,
+          "feedMmMin": 600,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 4.205530875,
+          "totalMin": 4.405530875
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "profile",
+            "radiusMm": 12,
+            "finishAllowanceMm": 0.3,
+            "toolDiameterMm": 12,
+            "stepdownMm": 24,
+            "stepoverMm": 0.3,
+            "radialStockMm": 0.3,
+            "layers": 1,
+            "passesPerLayer": 1,
+            "passes": 1,
+            "perimeterMm": 379.398224,
+            "layerLengthMm": 417.097336
+          },
+          "match": {
+            "operation": "profileFinish",
+            "diameterMm": 12,
+            "mode": "exact",
+            "requestedMm": 12,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 417.097336,
+          "feedMmMin": 430,
+          "toolChangeSec": 4.5,
+          "rapidSec": 4.5,
+          "auxSec": 9,
+          "cutMin": 0.9699938047,
+          "totalMin": 1.1199938047
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "chamfer",
+            "edge": "top",
+            "radiusMm": 12,
+            "chamferMm": 1,
+            "perimeterMm": 379.398224,
+            "passes": 1
+          },
+          "match": {
+            "operation": "chamfer",
+            "diameterMm": 10,
+            "mode": "exact",
+            "requestedMm": 10,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 379.398224,
+          "feedMmMin": 350,
+          "toolChangeSec": 3,
+          "rapidSec": 3,
+          "auxSec": 6,
+          "cutMin": 1.0839949257,
+          "totalMin": 1.1839949257
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "A",
+            "diameterMm": 9,
+            "depthMm": 24,
+            "through": true,
+            "count": 4,
+            "method": "axial",
+            "fromDiameterMm": 0,
+            "passes": 1
+          },
+          "match": {
+            "operation": "drill",
+            "diameterMm": 9,
+            "mode": "exact",
+            "requestedMm": 9,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 96,
+          "feedMmMin": 213,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.4507042254,
+          "totalMin": 0.5840375587
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "A",
+            "diameterMm": 16,
+            "depthMm": 9,
+            "through": false,
+            "count": 4,
+            "method": "axial",
+            "fromDiameterMm": 9,
+            "passes": 1
+          },
+          "match": {
+            "operation": "counterbore",
+            "diameterMm": 16,
+            "mode": "exact",
+            "requestedMm": 16,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 36,
+          "feedMmMin": 152,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.2368421053,
+          "totalMin": 0.3701754386
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 42,
+            "depthMm": 24,
+            "through": true,
+            "count": 1,
+            "method": "axial",
+            "fromDiameterMm": 0,
+            "passes": 1
+          },
+          "match": {
+            "operation": "drill",
+            "diameterMm": 42,
+            "mode": "exact",
+            "requestedMm": 42,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 24,
+          "feedMmMin": 114,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.2105263158,
+          "totalMin": 0.3438596491
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 54,
+            "depthMm": 6,
+            "through": false,
+            "count": 1,
+            "method": "boring",
+            "fromDiameterMm": 42,
+            "passes": 3,
+            "radialStepMm": 2
+          },
+          "match": {
+            "operation": "bore",
+            "diameterMm": 54,
+            "mode": "exact",
+            "requestedMm": 54,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 18,
+          "feedMmMin": 96,
+          "toolChangeSec": 5,
+          "rapidSec": 5,
+          "auxSec": 10,
+          "cutMin": 0.1875,
+          "totalMin": 0.3541666667
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 64,
+            "depthMm": 2,
+            "through": false,
+            "count": 1,
+            "method": "boring",
+            "fromDiameterMm": 54,
+            "passes": 3,
+            "radialStepMm": 2
+          },
+          "match": {
+            "operation": "bore",
+            "diameterMm": 64,
+            "mode": "exact",
+            "requestedMm": 64,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 6,
+          "feedMmMin": 86,
+          "toolChangeSec": 5,
+          "rapidSec": 5,
+          "auxSec": 10,
+          "cutMin": 0.0697674419,
+          "totalMin": 0.2364341085
+        },
+        {
+          "kind": "roughing",
+          "setup": 2,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 24,
+            "direction": "length",
+            "layers": 2,
+            "passesPerLayer": 3,
+            "passes": 6,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceRough",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 1.2,
+            "stockMm": 1.7
+          },
+          "lengthMm": 984,
+          "feedMmMin": 800,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 1.23,
+          "totalMin": 1.43
+        },
+        {
+          "kind": "finishing",
+          "setup": 2,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 20,
+            "direction": "length",
+            "layers": 1,
+            "passesPerLayer": 4,
+            "passes": 4,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceFinish",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 0.4,
+            "stockMm": 0.3
+          },
+          "lengthMm": 656,
+          "feedMmMin": 500,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 1.312,
+          "totalMin": 1.4453333333
+        },
+        {
+          "kind": "finishing",
+          "setup": 2,
+          "geometry": {
+            "mode": "chamfer",
+            "edge": "bottom",
+            "radiusMm": 12,
+            "chamferMm": 1,
+            "perimeterMm": 379.398224,
+            "passes": 1
+          },
+          "match": {
+            "operation": "chamfer",
+            "diameterMm": 10,
+            "mode": "exact",
+            "requestedMm": 10,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 379.398224,
+          "feedMmMin": 350,
+          "toolChangeSec": 3,
+          "rapidSec": 3,
+          "auxSec": 6,
+          "cutMin": 1.0839949257,
+          "totalMin": 1.1839949257
+        }
+      ],
+      "time": {
+        "programmingMin": 27.8,
+        "setupMin": 24,
+        "handlingMin": 2.3315,
+        "roughingMin": 6.665530875,
+        "finishingMin": 5.7619836561,
+        "drillingMin": 1.1553400883,
+        "toolChangeMin": 0.975,
+        "rapidMin": 0.975,
+        "auxMin": 1.95,
+        "cycleMin": 17.8643546193,
+        "totalMin": 230.4435461934
+      },
+      "machineCost": {
+        "machineType": "vmc",
+        "machineName": "立式加工中心",
+        "source": "actual",
+        "budget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "budgetCost": 19200,
+        "budgetRate": 120,
+        "ratePerHour": 135,
+        "samples": 1,
+        "actualHours": 180,
+        "effectiveHours": 160,
+        "actualCost": 21600,
+        "actualCosts": {
+          "depreciation": 7200,
+          "labor": 9600,
+          "electricity": 3600,
+          "maintenance": 1200,
+          "unallocated": 0
+        }
+      },
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 50.84,
+            "lifeMin": 240,
+            "unitPrice": 120,
+            "consumption": 0.2118333333,
+            "cost": 25.42,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 51.755246797,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.2875291489,
+            "cost": 25.88,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 21.679898514,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.0903329105,
+            "cost": 5.42,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 4.507042254,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0300469484,
+            "cost": 1.22,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 2.368421053,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0131578947,
+            "cost": 1.18,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 2.105263158,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0140350877,
+            "cost": 2.65,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 1.875,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.0078125,
+            "cost": 0.84,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 0.697674419,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0029069767,
+            "cost": 0.37,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 135.828546195,
+        "consumption": 0.6576548002
+      },
+      "cost": {
+        "material": 220.49,
+        "machining": 518.5,
+        "finish": 86.4,
+        "wear": 62.99,
+        "markup": 177.68,
+        "subtotal": 888.38,
+        "total": 1066.06,
+        "unit": 106.61
+      }
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "model": "qwen3.7-flash",
+  "attached": true,
+  "ms": 13182,
+  "source": "qwen",
+  "operations": [
+    {
+      "title": "粗铣顶面及外形轮廓",
+      "detail": "使用面铣刀或大径端铣刀，以顶面为基准进行粗加工。去除外层余量至尺寸120×80×24，留精加工余量约0.3-0.5mm。",
+      "kind": "roughing",
+      "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。基于铝合金粗铣效率估算，按矩形外轮廓走刀，包含圆角过渡",
+      "setup": 1,
+      "feedMmMin": 1200,
+      "auxSec": 15,
+      "lengthMm": 379.398224
+    },
+    {
+      "title": "精铣外形轮廓",
+      "detail": "换精车刀具（如R0.4或R0.2球头刀/倒角刀），沿成品120×80×R12轮廓精铣至尺寸，保证圆角半径和表面光洁度。",
+      "kind": "finishing",
+      "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。精铣进给降低以保证表面质量，按成品几何周长计算单圈行程",
+      "setup": 1,
+      "feedMmMin": 600,
+      "auxSec": 10,
+      "lengthMm": 379.398224
+    },
+    {
+      "title": "钻中心通孔 Ø42",
+      "detail": "使用Ø42钻头或预钻+镗孔工艺，加工中心通孔，深度贯穿零件厚度24mm。",
+      "kind": "drilling",
+      "basis": "通孔按成品厚度估算。24×1 = 24 mm。通孔加工按成品厚度自动计算轴向行程，进给依据铝合金钻孔参数",
+      "setup": 1,
+      "feedMmMin": 150,
+      "auxSec": 12,
+      "lengthMm": 24
+    },
+    {
+      "title": "镗中心台阶 Ø54 深6",
+      "detail": "使用镗刀或立铣刀，以顶面为基准，将中心孔扩镗至Ø54，深度控制在6mm。",
+      "kind": "finishing",
+      "basis": "10×1 = 10 mm。线性切削模拟环形槽加工，按直径差的一半作为单段径向行程估算",
+      "setup": 1,
+      "feedMmMin": 200,
+      "auxSec": 10,
+      "lengthMm": 10
+    },
+    {
+      "title": "镗中心台阶 Ø64 深2",
+      "detail": "继续扩镗或换刀，加工最外层台阶Ø64，深度2mm，与上一级台阶形成阶梯结构。",
+      "kind": "finishing",
+      "basis": "10×1 = 10 mm。同上述逻辑，按直径差估算单圈线性行程，保持精铣进给",
+      "setup": 1,
+      "feedMmMin": 200,
+      "auxSec": 10,
+      "lengthMm": 10
+    },
+    {
+      "title": "钻安装孔 Ø9 (4处)",
+      "detail": "在四个角部位置钻Ø9通孔，定位准确，深度贯穿24mm。",
+      "kind": "drilling",
+      "basis": "通孔按成品厚度估算。24×4 = 96 mm。小孔钻削进给较低，按通孔深度计算，重复次数计入孔数字段",
+      "setup": 1,
+      "feedMmMin": 80,
+      "auxSec": 20,
+      "lengthMm": 96
+    },
+    {
+      "title": "沉孔 Ø16 深9 (4处)",
+      "detail": "对四个Ø9孔进行沉孔加工，扩大至Ø16，深度9mm，用于螺栓头埋入。",
+      "kind": "drilling",
+      "basis": "3.5×4 = 14 mm。",
+      "setup": 1,
+      "feedMmMin": 150,
+      "auxSec": 25,
+      "lengthMm": 14
+    },
+    {
+      "title": "精铣底面",
+      "detail": "以顶面为基准反推，精铣底面至总高24mm，保证平行度。",
+      "kind": "finishing",
+      "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。精铣底面保证厚度尺寸，按成品轮廓走刀，进给适中",
+      "setup": 2,
+      "feedMmMin": 800,
+      "auxSec": 10,
+      "lengthMm": 379.398224
+    },
+    {
+      "title": "外缘倒角 C1",
+      "detail": "对所有外露垂直边缘进行C1倒角处理，去除毛刺并美观化。",
+      "kind": "finishing",
+      "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。倒角加工速度较慢，按外轮廓周长估算行程，包含四角圆弧过渡",
+      "setup": 2,
+      "feedMmMin": 400,
+      "auxSec": 15,
+      "lengthMm": 379.398224
+    }
+  ],
+  "code": "(工艺草稿 · 禁止直接上机)\n(SETUP <工件基准> <夹具> 装夹 1)\n(TOOL <待核刀具> 工步 1)\n(FACE <轮廓> <层深> <留量> 粗加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 2)\n(PROFILE <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 3)\n(FOR_EACH <已核孔表>)\n(DRILL <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 4)\n(POCKET <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 5)\n(POCKET <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 6)\n(FOR_EACH <已核孔表>)\n(DRILL <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 7)\n(FOR_EACH <已核孔表>)\n(COUNTERBORE <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(CHECK <本次装夹尺寸与余量>)\n(SETUP <工件基准> <夹具> 装夹 2)\n(TOOL <待核刀具> 工步 8)\n(FACE <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 9)\n(CHAMFER <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(CHECK <成品尺寸>)\n(END)",
+  "warnings": [
+    "仅供工艺评审，禁止直接上机。须由编程员核实图纸、装夹、刀具及机床参数，完成仿真与试切。",
+    "中心孔采用分层加工策略（钻+镗），实际编程需根据刀具刚性调整切深。",
+    "沉孔加工若使用复合刃刀具可合并工序，此处按标准工艺拆分估算。",
+    "翻面后底面加工依赖顶面精度，需确保二次装夹定位误差<0.02mm。",
+    "进给数值为铝合金标准工况估算值，实际需根据机床刚性和刀具状态修正。",
+    "独立装夹和翻面已按调机与装卸计时，不另加刀路。"
+  ],
+  "quote": {
+    "part": {
+      "name": "法兰安装板",
+      "material": "al6061",
+      "precision": "standard",
+      "finish": "anodize",
+      "length": 120,
+      "width": 80,
+      "height": 24,
+      "quantity": 10,
+      "removalPct": 24,
+      "holes": 5,
+      "setups": 2,
+      "allowance": 2,
+      "pricePerKg": 28,
+      "ratePerHour": 120,
+      "markupPct": 20
+    },
+    "stock": {
+      "length": 124,
+      "width": 84,
+      "height": 28,
+      "weightKg": 0.7874496,
+      "netWeightKg": 0.4727808,
+      "removedCm3": 116.544
+    },
+    "time": {
+      "programmingMin": 27.8,
+      "setupMin": 24,
+      "handlingMin": 2.3315,
+      "roughingMin": 0.3161651867,
+      "finishingMin": 2.1550737133,
+      "drillingMin": 1.4533333333,
+      "auxMin": 2.1166666667,
+      "cycleMin": 8.3727389,
+      "totalMin": 135.527389
+    },
+    "cost": {
+      "material": 220.49,
+      "machining": 271.05,
+      "finish": 86.4,
+      "markup": 115.59,
+      "subtotal": 577.94,
+      "total": 693.53,
+      "unit": 69.35
+    },
+    "warnings": [
+      "刀路长度、进给与辅助时间仅用于估价，请按实际 CAM 数据和机床节拍校准。",
+      "表面处理按外形六面面积估算，并计入每批最低收费，请核对外协价格。"
+    ],
+    "toolpath": {
+      "spec": {
+        "material": "al6061",
+        "length": 120,
+        "width": 80,
+        "height": 24,
+        "removalPct": 24,
+        "holes": 5,
+        "setups": 2,
+        "precision": "standard",
+        "finish": "anodize",
+        "allowance": 2
+      },
+      "operations": [
+        {
+          "title": "粗铣顶面及外形轮廓",
+          "setup": 1,
+          "kind": "roughing",
+          "lengthMm": 379.398224,
+          "feedMmMin": 1200,
+          "auxSec": 15,
+          "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。基于铝合金粗铣效率估算，按矩形外轮廓走刀，包含圆角过渡",
+          "cutMin": 0.3161651867,
+          "totalMin": 0.5661651867
+        },
+        {
+          "title": "精铣外形轮廓",
+          "setup": 1,
+          "kind": "finishing",
+          "lengthMm": 379.398224,
+          "feedMmMin": 600,
+          "auxSec": 10,
+          "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。精铣进给降低以保证表面质量，按成品几何周长计算单圈行程",
+          "cutMin": 0.6323303733,
+          "totalMin": 0.79899704
+        },
+        {
+          "title": "钻中心通孔 Ø42",
+          "setup": 1,
+          "kind": "drilling",
+          "lengthMm": 24,
+          "feedMmMin": 150,
+          "auxSec": 12,
+          "basis": "通孔按成品厚度估算。24×1 = 24 mm。通孔加工按成品厚度自动计算轴向行程，进给依据铝合金钻孔参数",
+          "cutMin": 0.16,
+          "totalMin": 0.36
+        },
+        {
+          "title": "镗中心台阶 Ø54 深6",
+          "setup": 1,
+          "kind": "finishing",
+          "lengthMm": 10,
+          "feedMmMin": 200,
+          "auxSec": 10,
+          "basis": "10×1 = 10 mm。线性切削模拟环形槽加工，按直径差的一半作为单段径向行程估算",
+          "cutMin": 0.05,
+          "totalMin": 0.2166666667
+        },
+        {
+          "title": "镗中心台阶 Ø64 深2",
+          "setup": 1,
+          "kind": "finishing",
+          "lengthMm": 10,
+          "feedMmMin": 200,
+          "auxSec": 10,
+          "basis": "10×1 = 10 mm。同上述逻辑，按直径差估算单圈线性行程，保持精铣进给",
+          "cutMin": 0.05,
+          "totalMin": 0.2166666667
+        },
+        {
+          "title": "钻安装孔 Ø9 (4处)",
+          "setup": 1,
+          "kind": "drilling",
+          "lengthMm": 96,
+          "feedMmMin": 80,
+          "auxSec": 20,
+          "basis": "通孔按成品厚度估算。24×4 = 96 mm。小孔钻削进给较低，按通孔深度计算，重复次数计入孔数字段",
+          "cutMin": 1.2,
+          "totalMin": 1.5333333333
+        },
+        {
+          "title": "沉孔 Ø16 深9 (4处)",
+          "setup": 1,
+          "kind": "drilling",
+          "lengthMm": 14,
+          "feedMmMin": 150,
+          "auxSec": 25,
+          "basis": "3.5×4 = 14 mm。",
+          "cutMin": 0.0933333333,
+          "totalMin": 0.51
+        },
+        {
+          "title": "精铣底面",
+          "setup": 2,
+          "kind": "finishing",
+          "lengthMm": 379.398224,
+          "feedMmMin": 800,
+          "auxSec": 10,
+          "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。精铣底面保证厚度尺寸，按成品轮廓走刀，进给适中",
+          "cutMin": 0.47424778,
+          "totalMin": 0.6409144467
+        },
+        {
+          "title": "外缘倒角 C1",
+          "setup": 2,
+          "kind": "finishing",
+          "lengthMm": 379.398224,
+          "feedMmMin": 400,
+          "auxSec": 15,
+          "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。倒角加工速度较慢，按外轮廓周长估算行程，包含四角圆弧过渡",
+          "cutMin": 0.94849556,
+          "totalMin": 1.19849556
+        }
+      ],
+      "lengthMm": 1671.592896,
+      "cutMin": 3.9245722333,
+      "auxMin": 2.1166666667
+    }
+  }
+}

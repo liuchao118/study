@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1300" height="1500" viewBox="0 0 1300 1500" lang="zh-CN" role="img"
+     aria-labelledby="title desc">
+  <title id="title">法兰安装板 · 报价示例图</title>
+  <desc id="desc">6061 铝合金，120 × 80 × 24 毫米，俯视图与通过中心的 A-A 剖视图。</desc>
+  <defs>
+    <style>
+      text { font-family: "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif; fill: #102c4d }
+      .outline { fill: none; stroke: #102c4d; stroke-width: 3.6; stroke-linejoin: round }
+      .axis { fill: none; stroke: #517ca5; stroke-width: 1.7; stroke-dasharray: 32 7 5 7 }
+      .witness { fill: none; stroke: #487cae; stroke-width: 1.65 }
+      .dimension, .leader { fill: none; stroke: #145899; stroke-width: 2.1; marker-start: url(#arrow) }
+      .dimension { marker-end: url(#arrow) }
+      .measure { font-weight: 500; font-size: 30px; fill: #114f8c; text-anchor: middle }
+      .note { font-weight: 500; font-size: 29px; fill: #114f8c }
+      .label { font-size: 26px; fill: #486987 }
+      .value { font-size: 31px; font-weight: 500 }
+      .rule { fill: none; stroke: #345777; stroke-width: 1.8 }
+    </style>
+    <marker id="arrow" viewBox="0 0 16 10" refX="15" refY="5" markerWidth="16" markerHeight="10"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 16 5 0 10Z" fill="#145899"/>
+    </marker>
+    <pattern id="hatch" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M-1 1 1-1 M-1 19 19-1 M17 19 19 17" fill="none" stroke="#597fa4" stroke-width="1.75"/>
+    </pattern>
+    <!-- Geometry in both views is drawn at 6.5 SVG units per mm. -->
+    <g id="mount">
+      <circle class="outline" r="52"/>
+      <circle class="outline" r="29.25"/>
+      <path class="axis" d="M-64 0H64 M0-64V64" stroke-dashoffset="3"/>
+    </g>
+    <path id="cut" class="outline" style="fill:url(#hatch)"
+          d="M194.5 901H370V914H402.5V940H441.5V1057H194.5L188 1050.5V907.5Z"/>
+  </defs>
+  <rect width="1300" height="1500" fill="white"/>
+  <rect x="22" y="22" width="1256" height="1456" class="outline" style="stroke-width:2.5"/>
+  <rect x="23" y="23" width="1254" height="72" fill="#eef5fc"/>
+  <path class="rule" d="M22 95H1278"/>
+  <g transform="translate(67 59)" stroke="#155994" fill="none" stroke-width="3">
+    <circle r="17"/><circle r="7"/><path d="M-25 0H-11M11 0H25M0-25V-11M0 11V25"/>
+  </g>
+  <text x="110" y="73" font-size="39" font-weight="600">法兰安装板</text>
+  <text x="1249" y="70" text-anchor="end" font-size="26" font-weight="500" fill="#385777">报价示例图　 /　单位 mm　 /　01</text>
+
+  <!-- Top view. The two outer contours represent the upper chamfer. -->
+  <rect x="188" y="236" width="780" height="520" rx="78" class="outline"/>
+  <rect x="194.5" y="242.5" width="767" height="507" rx="71.5" class="outline" style="stroke-width:2"/>
+  <use xlink:href="#mount" x="272.5" y="320.5"/>
+  <use xlink:href="#mount" x="883.5" y="320.5"/>
+  <use xlink:href="#mount" x="272.5" y="671.5"/>
+  <use xlink:href="#mount" x="883.5" y="671.5"/>
+  <g class="outline" transform="translate(578 496)">
+    <circle r="208"/><circle r="175.5"/><circle r="136.5"/>
+  </g>
+  <path class="axis" d="M143 496H1013 M578 265V727"/>
+  <path d="M133 496H184M972 496H1023" fill="none" stroke="#102c4d" stroke-width="4"/>
+  <path d="M156 465V495M1000 465V495" class="dimension" style="marker-start:none;stroke-width:3.5"/>
+  <g font-size="29" font-weight="600" text-anchor="middle">
+    <text x="156" y="455">A</text><text x="1000" y="455">A</text>
+  </g>
+  <path class="witness" d="M188 295V140M968 295V140M272.5 246V192M883.5 246V192
+       M245 236H63M245 756H63M201 320.5H115M201 671.5H115"/>
+  <path class="dimension" d="M188 148H968"/>
+  <path class="dimension" d="M188 200H272.5"/>
+  <path class="dimension" d="M272.5 200H883.5"/>
+  <path class="dimension" d="M71 236V756"/>
+  <path class="dimension" d="M123 236V320.5"/>
+  <path class="dimension" d="M123 320.5V671.5"/>
+  <text class="measure" x="578" y="138">120</text>
+  <text class="measure" x="230" y="190">13</text>
+  <text class="measure" x="578" y="190">94</text>
+  <text class="measure" transform="translate(61 496) rotate(-90)">80</text>
+  <text class="measure" transform="translate(113 278) rotate(-90)">13</text>
+  <text class="measure" transform="translate(113 496) rotate(-90)">54</text>
+
+  <!-- Feature callouts -->
+  <path class="leader" d="M945.15 258.85 1020 184H1188"/>
+  <text x="1030" y="172" class="note">4 × R12</text>
+  <path class="leader" d="M911.32 329.54 1002 359H1246"/>
+  <text x="1030" y="341" class="note">4 × Ø9 通孔</text>
+  <text x="1030" y="401" class="note">沉孔 Ø16 深 9</text>
+  <path class="leader" d="M707.82 538.18 1008 635.72H1246"/>
+  <text x="1030" y="617" class="note">Ø42 通孔</text>
+  <text x="1030" y="676" class="note">台阶 Ø54 深 6</text>
+  <text x="1030" y="718" class="note">台阶 Ø64 深 2</text>
+
+  <!-- Central section A-A. All steps are measured from the top plane. -->
+  <use xlink:href="#cut"/>
+  <path class="outline" style="fill:url(#hatch)"
+        d="M961.5 901H786V914H753.5V940H714.5V1057H961.5L968 1050.5V907.5Z"/>
+  <path class="axis" d="M578 896V1077"/>
+  <path class="witness" d="M370 889V812M786 889V812M402.5 904V864M753.5 904V864
+       M441.5 1067V1128M714.5 1067V1128M183 901H90M183 1057H90"/>
+  <path class="dimension" d="M370 820H786"/>
+  <path class="dimension" d="M402.5 872H753.5"/>
+  <path class="dimension" d="M441.5 1120H714.5"/>
+  <path class="dimension" d="M98 901V1057"/>
+  <text class="measure" x="578" y="810">Ø64</text>
+  <text class="measure" x="578" y="862">Ø54</text>
+  <text class="measure" x="578" y="1110">Ø42</text>
+  <text class="measure" transform="translate(88 979) rotate(-90)">24</text>
+  <path class="leader" d="M964.75 904.25 1038 831H1246"/>
+  <text x="1040" y="816" class="note">外轮廓上下边</text>
+  <text x="1040" y="873" class="note">C1 倒角</text>
+  <text x="1030" y="989" class="label">深度均以顶面</text>
+  <text x="1030" y="1027" class="label">为测量基准</text>
+  <text x="203" y="1117" font-size="29" font-weight="600">A – A 剖视</text>
+
+  <!-- Title and quotation data -->
+  <rect x="23" y="1161" width="1254" height="80" fill="#eef5fc"/>
+  <path class="rule" d="M22 1161H1278M22 1241H1278M22 1320H1278M22 1399H1278
+       M472 1161V1478M881 1161V1478"/>
+  <text class="label" x="45" y="1211">零件名称</text>
+  <text class="value" x="206" y="1212">法兰安装板</text>
+  <text class="label" x="496" y="1211">图号</text>
+  <text class="value" x="654" y="1212">XS-1208-A</text>
+  <text class="label" x="905" y="1211">图纸用途</text>
+  <text class="value" x="1065" y="1212">估价参考</text>
+  <text class="label" x="45" y="1290">材料</text>
+  <text class="value" x="206" y="1291">6061 铝合金</text>
+  <text class="label" x="496" y="1290">表面处理</text>
+  <text class="value" x="654" y="1291">阳极氧化</text>
+  <text class="label" x="905" y="1290">数量</text>
+  <text class="value" x="1065" y="1291">10 件</text>
+  <text class="label" x="45" y="1369">外形尺寸</text>
+  <text class="value" x="206" y="1370">120 × 80 × 24</text>
+  <text class="label" x="496" y="1369">精度等级</text>
+  <text class="value" x="654" y="1370">标准</text>
+  <text class="label" x="905" y="1369">总孔数</text>
+  <text class="value" x="1065" y="1370">5 个</text>
+  <text class="label" x="45" y="1448">加工方式</text>
+  <text class="value" x="206" y="1449">三轴铣削</text>
+  <text class="label" x="496" y="1448">装夹次数</text>
+  <text class="value" x="654" y="1449">2 次</text>
+  <text class="label" x="905" y="1448">去除率</text>
+  <text class="value" x="1065" y="1449">24%</text>
+</svg>

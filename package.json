@@ -1,0 +1,34 @@
+{
+  "name": "xisuan-cnc",
+  "private": true,
+  "version": "0.1.0",
+  "description": "铣算 · CNC 三轴铣削报价小程序和计算服务",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "start:share": "node server/index.js --share-only",
+    "test": "node --test server/test/*.test.js",
+    "dev:wx": "uni -p mp-weixin",
+    "dev:h5": "uni -p h5",
+    "build:wx": "uni build -p mp-weixin && node tools/check-weixin.js",
+    "build:h5": "uni build -p h5",
+    "build": "npm run build:wx && npm run build:h5",
+    "test:e2e": "node --test tools/browser.test.js"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5030920261208001",
+    "@dcloudio/uni-components": "3.0.0-5030920261208001",
+    "@dcloudio/uni-h5": "3.0.0-5030920261208001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-5030920261208001",
+    "vue": "3.4.21",
+    "vue-i18n": "9.14.5"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.31",
+    "@dcloudio/vite-plugin-uni": "3.0.0-5030920261208001",
+    "playwright": "1.62.1",
+    "vite": "5.2.8"
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "note": "使用四类模拟辅助工时校准后的临时参数库，重新附内置示例图调用千问。",
+  "source": "qwen",
+  "revision": "78901805f5a5",
+  "time": {
+    "programmingMin": 27.8,
+    "setupMin": 32,
+    "handlingMin": 3,
+    "roughingMin": 6.665530875,
+    "finishingMin": 5.7619836561,
+    "drillingMin": 1.1553400883,
+    "toolChangeMin": 1.1416666667,
+    "rapidMin": 1.175,
+    "auxMin": 2.3166666667,
+    "cycleMin": 18.899521286,
+    "totalMin": 248.7952128601
+  },
+  "cost": {
+    "material": 220.49,
+    "machining": 497.59,
+    "finish": 86.4,
+    "markup": 160.9,
+    "subtotal": 804.48,
+    "total": 965.38,
+    "unit": 96.54
+  },
+  "operations": [
+    {
+      "setup": 1,
+      "kind": "roughing",
+      "geometry": {
+        "mode": "face",
+        "toolDiameterMm": 40,
+        "stepoverMm": 24,
+        "direction": "length",
+        "layers": 2,
+        "passesPerLayer": 3,
+        "passes": 6,
+        "passLengthMm": 164
+      },
+      "lengthMm": 984,
+      "feedMmMin": 800,
+      "cutMin": 1.23,
+      "toolChangeSec": 10,
+      "rapidSec": 9,
+      "auxSec": 19,
+      "match": {
+        "operation": "faceRough",
+        "diameterMm": 40,
+        "mode": "exact",
+        "requestedMm": 40,
+        "material": "al6061",
+        "revision": "78901805f5a5",
+        "auxCalibrated": true,
+        "stepdownMm": 1.2,
+        "stockMm": 1.7
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "finishing",
+      "geometry": {
+        "mode": "face",
+        "toolDiameterMm": 40,
+        "stepoverMm": 20,
+        "direction": "length",
+        "layers": 1,
+        "passesPerLayer": 4,
+        "passes": 4,
+        "passLengthMm": 164
+      },
+      "lengthMm": 656,
+      "feedMmMin": 500,
+      "cutMin": 1.312,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "match": {
+        "operation": "faceFinish",
+        "diameterMm": 40,
+        "mode": "exact",
+        "requestedMm": 40,
+        "material": "al6061",
+        "revision": "78901805f5a5",
+        "stepdownMm": 0.4,
+        "stockMm": 0.3
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "roughing",
+      "geometry": {
+        "mode": "profile",
+        "radiusMm": 12,
+        "finishAllowanceMm": 0.3,
+        "toolDiameterMm": 12,
+        "stepdownMm": 9,
+        "stepoverMm": 1.2,
+        "radialStockMm": 1.7,
+        "layers": 3,
+        "passesPerLayer": 2,
+        "passes": 6,
+        "perimeterMm": 379.398224,
+        "layerLengthMm": 841.106175
+      },
+      "lengthMm": 2523.318525,
+      "feedMmMin": 600,
+      "cutMin": 4.205530875,
+      "toolChangeSec": 8,
+      "rapidSec": 12,
+      "auxSec": 20,
+      "match": {
+        "operation": "profileRough",
+        "diameterMm": 12,
+        "mode": "exact",
+        "requestedMm": 12,
+        "material": "al6061",
+        "revision": "78901805f5a5",
+        "auxCalibrated": true
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "finishing",
+      "geometry": {
+        "mode": "profile",
+        "radiusMm": 12,
+        "finishAllowanceMm": 0.3,
+        "toolDiameterMm": 12,
+        "stepdownMm": 24,
+        "stepoverMm": 0.3,
+        "radialStockMm": 0.3,
+        "layers": 1,
+        "passesPerLayer": 1,
+        "passes": 1,
+        "perimeterMm": 379.398224,
+        "layerLengthMm": 417.097336
+      },
+      "lengthMm": 417.097336,
+      "feedMmMin": 430,
+      "cutMin": 0.9699938047,
+      "toolChangeSec": 4.5,
+      "rapidSec": 4.5,
+      "auxSec": 9,
+      "match": {
+        "operation": "profileFinish",
+        "diameterMm": 12,
+        "mode": "exact",
+        "requestedMm": 12,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "finishing",
+      "geometry": {
+        "mode": "chamfer",
+        "edge": "top",
+        "radiusMm": 12,
+        "chamferMm": 1,
+        "perimeterMm": 379.398224,
+        "passes": 1
+      },
+      "lengthMm": 379.398224,
+      "feedMmMin": 350,
+      "cutMin": 1.0839949257,
+      "toolChangeSec": 3,
+      "rapidSec": 3,
+      "auxSec": 6,
+      "match": {
+        "operation": "chamfer",
+        "diameterMm": 10,
+        "mode": "exact",
+        "requestedMm": 10,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "drilling",
+      "geometry": {
+        "mode": "hole",
+        "group": "A",
+        "diameterMm": 9,
+        "depthMm": 24,
+        "through": true,
+        "count": 4,
+        "method": "axial",
+        "fromDiameterMm": 0,
+        "passes": 1
+      },
+      "lengthMm": 96,
+      "feedMmMin": 213,
+      "cutMin": 0.4507042254,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "match": {
+        "operation": "drill",
+        "diameterMm": 9,
+        "mode": "exact",
+        "requestedMm": 9,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "drilling",
+      "geometry": {
+        "mode": "hole",
+        "group": "A",
+        "diameterMm": 16,
+        "depthMm": 9,
+        "through": false,
+        "count": 4,
+        "method": "axial",
+        "fromDiameterMm": 9,
+        "passes": 1
+      },
+      "lengthMm": 36,
+      "feedMmMin": 152,
+      "cutMin": 0.2368421053,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "match": {
+        "operation": "counterbore",
+        "diameterMm": 16,
+        "mode": "exact",
+        "requestedMm": 16,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "drilling",
+      "geometry": {
+        "mode": "hole",
+        "group": "B",
+        "diameterMm": 42,
+        "depthMm": 24,
+        "through": true,
+        "count": 1,
+        "method": "axial",
+        "fromDiameterMm": 0,
+        "passes": 1
+      },
+      "lengthMm": 24,
+      "feedMmMin": 114,
+      "cutMin": 0.2105263158,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "match": {
+        "operation": "drill",
+        "diameterMm": 42,
+        "mode": "exact",
+        "requestedMm": 42,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "drilling",
+      "geometry": {
+        "mode": "hole",
+        "group": "B",
+        "diameterMm": 54,
+        "depthMm": 6,
+        "through": false,
+        "count": 1,
+        "method": "boring",
+        "fromDiameterMm": 42,
+        "passes": 3,
+        "radialStepMm": 2
+      },
+      "lengthMm": 18,
+      "feedMmMin": 96,
+      "cutMin": 0.1875,
+      "toolChangeSec": 5,
+      "rapidSec": 5,
+      "auxSec": 10,
+      "match": {
+        "operation": "bore",
+        "diameterMm": 54,
+        "mode": "exact",
+        "requestedMm": 54,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 1,
+      "kind": "drilling",
+      "geometry": {
+        "mode": "hole",
+        "group": "B",
+        "diameterMm": 64,
+        "depthMm": 2,
+        "through": false,
+        "count": 1,
+        "method": "boring",
+        "fromDiameterMm": 54,
+        "passes": 3,
+        "radialStepMm": 2
+      },
+      "lengthMm": 6,
+      "feedMmMin": 86,
+      "cutMin": 0.0697674419,
+      "toolChangeSec": 5,
+      "rapidSec": 5,
+      "auxSec": 10,
+      "match": {
+        "operation": "bore",
+        "diameterMm": 64,
+        "mode": "exact",
+        "requestedMm": 64,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    },
+    {
+      "setup": 2,
+      "kind": "roughing",
+      "geometry": {
+        "mode": "face",
+        "toolDiameterMm": 40,
+        "stepoverMm": 24,
+        "direction": "length",
+        "layers": 2,
+        "passesPerLayer": 3,
+        "passes": 6,
+        "passLengthMm": 164
+      },
+      "lengthMm": 984,
+      "feedMmMin": 800,
+      "cutMin": 1.23,
+      "toolChangeSec": 10,
+      "rapidSec": 9,
+      "auxSec": 19,
+      "match": {
+        "operation": "faceRough",
+        "diameterMm": 40,
+        "mode": "exact",
+        "requestedMm": 40,
+        "material": "al6061",
+        "revision": "78901805f5a5",
+        "auxCalibrated": true,
+        "stepdownMm": 1.2,
+        "stockMm": 1.7
+      }
+    },
+    {
+      "setup": 2,
+      "kind": "finishing",
+      "geometry": {
+        "mode": "face",
+        "toolDiameterMm": 40,
+        "stepoverMm": 20,
+        "direction": "length",
+        "layers": 1,
+        "passesPerLayer": 4,
+        "passes": 4,
+        "passLengthMm": 164
+      },
+      "lengthMm": 656,
+      "feedMmMin": 500,
+      "cutMin": 1.312,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "match": {
+        "operation": "faceFinish",
+        "diameterMm": 40,
+        "mode": "exact",
+        "requestedMm": 40,
+        "material": "al6061",
+        "revision": "78901805f5a5",
+        "stepdownMm": 0.4,
+        "stockMm": 0.3
+      }
+    },
+    {
+      "setup": 2,
+      "kind": "finishing",
+      "geometry": {
+        "mode": "chamfer",
+        "edge": "bottom",
+        "radiusMm": 12,
+        "chamferMm": 1,
+        "perimeterMm": 379.398224,
+        "passes": 1
+      },
+      "lengthMm": 379.398224,
+      "feedMmMin": 350,
+      "cutMin": 1.0839949257,
+      "toolChangeSec": 3,
+      "rapidSec": 3,
+      "auxSec": 6,
+      "match": {
+        "operation": "chamfer",
+        "diameterMm": 10,
+        "mode": "exact",
+        "requestedMm": 10,
+        "material": "al6061",
+        "revision": "78901805f5a5"
+      }
+    }
+  ]
+}

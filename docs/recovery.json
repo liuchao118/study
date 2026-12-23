@@ -1,0 +1,1199 @@
+{
+  "note": "千问法兰安装板示例图。回收重量、金额和生产记录均为模拟数据。",
+  "record": {
+    "producedCount": 100,
+    "scrapCount": 4,
+    "actualWeightKg": 25,
+    "actualAmount": 300
+  },
+  "rules": [
+    {
+      "material": "al6061",
+      "samples": 1,
+      "theoreticalKg": 33.3580032,
+      "actualWeightKg": 25,
+      "actualAmount": 300
+    }
+  ],
+  "measurement": {
+    "material": "al6061",
+    "materialName": "6061 铝合金",
+    "producedCount": 100,
+    "scrapCount": 4,
+    "theoreticalKg": 33.3580032,
+    "actualWeightKg": 25,
+    "actualAmount": 300,
+    "ratePct": 74.94453385,
+    "pricePerKg": 12
+  },
+  "warnings": [],
+  "batches": [
+    {
+      "quantity": 2,
+      "noRecovery": {
+        "material": 44.1,
+        "machining": 175.06,
+        "finish": 60,
+        "wear": 12.6,
+        "inspection": 3.75,
+        "packaging": 9.15,
+        "freight": 4.2,
+        "scrap": 2.62,
+        "rework": 1.14,
+        "markup": 62.52,
+        "subtotal": 312.62,
+        "total": 375.14,
+        "unit": 187.57
+      },
+      "before": {
+        "recoveryCost": {
+          "material": "al6061",
+          "materialName": "6061 铝合金",
+          "source": "budget",
+          "samples": 0,
+          "blankKg": 0.7874496,
+          "finishedKg": 0.4727808,
+          "chipKg": 0.6293376,
+          "scrapKg": 0.0321408,
+          "theoreticalKg": 0.6614784,
+          "expectedScrap": 0.0408163265,
+          "ratePct": 80,
+          "pricePerKg": 10,
+          "recoveredKg": 0.52918272,
+          "revenue": 5.29,
+          "credit": 5.29,
+          "grossMaterial": 44.1,
+          "netMaterial": 38.81,
+          "capped": false
+        },
+        "cost": {
+          "material": 38.81,
+          "machining": 175.06,
+          "finish": 60,
+          "wear": 12.6,
+          "inspection": 3.75,
+          "packaging": 9.15,
+          "freight": 4.2,
+          "scrap": 2.62,
+          "rework": 1.14,
+          "markup": 61.47,
+          "subtotal": 307.33,
+          "total": 368.8,
+          "unit": 184.4,
+          "recovery": 5.29
+        }
+      },
+      "after": {
+        "recoveryCost": {
+          "material": "al6061",
+          "materialName": "6061 铝合金",
+          "source": "actual",
+          "samples": 1,
+          "blankKg": 0.7874496,
+          "finishedKg": 0.4727808,
+          "chipKg": 0.6293376,
+          "scrapKg": 0.0321408,
+          "theoreticalKg": 0.6614784,
+          "expectedScrap": 0.0408163265,
+          "ratePct": 74.94453385,
+          "pricePerKg": 12,
+          "recoveredKg": 0.4957419,
+          "revenue": 5.95,
+          "credit": 5.95,
+          "grossMaterial": 44.1,
+          "netMaterial": 38.15,
+          "capped": false
+        },
+        "cost": {
+          "material": 38.15,
+          "machining": 175.06,
+          "finish": 60,
+          "wear": 12.6,
+          "inspection": 3.75,
+          "packaging": 9.15,
+          "freight": 4.2,
+          "scrap": 2.62,
+          "rework": 1.14,
+          "markup": 61.33,
+          "subtotal": 306.67,
+          "total": 368,
+          "unit": 184,
+          "recovery": 5.95
+        }
+      }
+    },
+    {
+      "quantity": 10,
+      "noRecovery": {
+        "material": 220.49,
+        "machining": 460.89,
+        "finish": 86.4,
+        "wear": 62.99,
+        "inspection": 7.5,
+        "packaging": 13.76,
+        "freight": 15.6,
+        "scrap": 13.08,
+        "rework": 5.71,
+        "markup": 177.28,
+        "subtotal": 886.42,
+        "total": 1063.7,
+        "unit": 106.37
+      },
+      "before": {
+        "recoveryCost": {
+          "material": "al6061",
+          "materialName": "6061 铝合金",
+          "source": "budget",
+          "samples": 0,
+          "blankKg": 0.7874496,
+          "finishedKg": 0.4727808,
+          "chipKg": 3.146688,
+          "scrapKg": 0.160704,
+          "theoreticalKg": 3.307392,
+          "expectedScrap": 0.2040816327,
+          "ratePct": 80,
+          "pricePerKg": 10,
+          "recoveredKg": 2.6459136,
+          "revenue": 26.46,
+          "credit": 26.46,
+          "grossMaterial": 220.49,
+          "netMaterial": 194.03,
+          "capped": false
+        },
+        "cost": {
+          "material": 194.03,
+          "machining": 460.89,
+          "finish": 86.4,
+          "wear": 62.99,
+          "inspection": 7.5,
+          "packaging": 13.76,
+          "freight": 15.6,
+          "scrap": 13.08,
+          "rework": 5.71,
+          "markup": 171.99,
+          "subtotal": 859.96,
+          "total": 1031.95,
+          "unit": 103.2,
+          "recovery": 26.46
+        }
+      },
+      "after": {
+        "recoveryCost": {
+          "material": "al6061",
+          "materialName": "6061 铝合金",
+          "source": "actual",
+          "samples": 1,
+          "blankKg": 0.7874496,
+          "finishedKg": 0.4727808,
+          "chipKg": 3.146688,
+          "scrapKg": 0.160704,
+          "theoreticalKg": 3.307392,
+          "expectedScrap": 0.2040816327,
+          "ratePct": 74.94453385,
+          "pricePerKg": 12,
+          "recoveredKg": 2.47870952,
+          "revenue": 29.74,
+          "credit": 29.74,
+          "grossMaterial": 220.49,
+          "netMaterial": 190.75,
+          "capped": false
+        },
+        "cost": {
+          "material": 190.75,
+          "machining": 460.89,
+          "finish": 86.4,
+          "wear": 62.99,
+          "inspection": 7.5,
+          "packaging": 13.76,
+          "freight": 15.6,
+          "scrap": 13.08,
+          "rework": 5.71,
+          "markup": 171.34,
+          "subtotal": 856.68,
+          "total": 1028.02,
+          "unit": 102.8,
+          "recovery": 29.74
+        }
+      }
+    },
+    {
+      "quantity": 20,
+      "noRecovery": {
+        "material": 440.97,
+        "machining": 818.17,
+        "finish": 172.8,
+        "wear": 125.97,
+        "inspection": 15,
+        "packaging": 27.52,
+        "freight": 31.2,
+        "scrap": 26.15,
+        "rework": 11.43,
+        "markup": 333.84,
+        "subtotal": 1669.21,
+        "total": 2003.05,
+        "unit": 100.15
+      },
+      "before": {
+        "recoveryCost": {
+          "material": "al6061",
+          "materialName": "6061 铝合金",
+          "source": "budget",
+          "samples": 0,
+          "blankKg": 0.7874496,
+          "finishedKg": 0.4727808,
+          "chipKg": 6.293376,
+          "scrapKg": 0.321408,
+          "theoreticalKg": 6.614784,
+          "expectedScrap": 0.4081632653,
+          "ratePct": 80,
+          "pricePerKg": 10,
+          "recoveredKg": 5.2918272,
+          "revenue": 52.92,
+          "credit": 52.92,
+          "grossMaterial": 440.97,
+          "netMaterial": 388.05,
+          "capped": false
+        },
+        "cost": {
+          "material": 388.05,
+          "machining": 818.17,
+          "finish": 172.8,
+          "wear": 125.97,
+          "inspection": 15,
+          "packaging": 27.52,
+          "freight": 31.2,
+          "scrap": 26.15,
+          "rework": 11.43,
+          "markup": 323.26,
+          "subtotal": 1616.29,
+          "total": 1939.55,
+          "unit": 96.98,
+          "recovery": 52.92
+        }
+      },
+      "after": {
+        "recoveryCost": {
+          "material": "al6061",
+          "materialName": "6061 铝合金",
+          "source": "actual",
+          "samples": 1,
+          "blankKg": 0.7874496,
+          "finishedKg": 0.4727808,
+          "chipKg": 6.293376,
+          "scrapKg": 0.321408,
+          "theoreticalKg": 6.614784,
+          "expectedScrap": 0.4081632653,
+          "ratePct": 74.94453385,
+          "pricePerKg": 12,
+          "recoveredKg": 4.95741903,
+          "revenue": 59.49,
+          "credit": 59.49,
+          "grossMaterial": 440.97,
+          "netMaterial": 381.48,
+          "capped": false
+        },
+        "cost": {
+          "material": 381.48,
+          "machining": 818.17,
+          "finish": 172.8,
+          "wear": 125.97,
+          "inspection": 15,
+          "packaging": 27.52,
+          "freight": 31.2,
+          "scrap": 26.15,
+          "rework": 11.43,
+          "markup": 321.94,
+          "subtotal": 1609.72,
+          "total": 1931.66,
+          "unit": 96.58,
+          "recovery": 59.49
+        }
+      }
+    }
+  ],
+  "combined": {
+    "production": {
+      "producedCount": 100,
+      "scrapCount": 4,
+      "reworkCount": 8,
+      "reworkMin": 60,
+      "reworkCost": 40,
+      "costBasis": "extra"
+    },
+    "noRecovery": {
+      "material": 220.49,
+      "machining": 460.89,
+      "finish": 86.4,
+      "wear": 62.99,
+      "inspection": 7.5,
+      "packaging": 13.76,
+      "freight": 15.6,
+      "scrap": 26.7,
+      "rework": 16.67,
+      "markup": 182.2,
+      "subtotal": 911,
+      "total": 1093.2,
+      "unit": 109.32
+    },
+    "before": {
+      "recoveryCost": {
+        "material": "al6061",
+        "materialName": "6061 铝合金",
+        "source": "budget",
+        "samples": 0,
+        "blankKg": 0.7874496,
+        "finishedKg": 0.4727808,
+        "chipKg": 3.146688,
+        "scrapKg": 0.328104,
+        "theoreticalKg": 3.474792,
+        "expectedScrap": 0.4166666667,
+        "ratePct": 80,
+        "pricePerKg": 10,
+        "recoveredKg": 2.7798336,
+        "revenue": 27.8,
+        "credit": 27.8,
+        "grossMaterial": 220.49,
+        "netMaterial": 192.69,
+        "capped": false
+      },
+      "cost": {
+        "material": 192.69,
+        "machining": 460.89,
+        "finish": 86.4,
+        "wear": 62.99,
+        "inspection": 7.5,
+        "packaging": 13.76,
+        "freight": 15.6,
+        "scrap": 26.7,
+        "rework": 16.67,
+        "markup": 176.64,
+        "subtotal": 883.2,
+        "total": 1059.84,
+        "unit": 105.98,
+        "recovery": 27.8
+      }
+    },
+    "after": {
+      "recoveryCost": {
+        "material": "al6061",
+        "materialName": "6061 铝合金",
+        "source": "actual",
+        "samples": 1,
+        "blankKg": 0.7874496,
+        "finishedKg": 0.4727808,
+        "chipKg": 3.146688,
+        "scrapKg": 0.328104,
+        "theoreticalKg": 3.474792,
+        "expectedScrap": 0.4166666667,
+        "ratePct": 74.94453385,
+        "pricePerKg": 12,
+        "recoveredKg": 2.60416667,
+        "revenue": 31.25,
+        "credit": 31.25,
+        "grossMaterial": 220.49,
+        "netMaterial": 189.24,
+        "capped": false
+      },
+      "cost": {
+        "material": 189.24,
+        "machining": 460.89,
+        "finish": 86.4,
+        "wear": 62.99,
+        "inspection": 7.5,
+        "packaging": 13.76,
+        "freight": 15.6,
+        "scrap": 26.7,
+        "rework": 16.67,
+        "markup": 175.95,
+        "subtotal": 879.75,
+        "total": 1055.7,
+        "unit": 105.57,
+        "recovery": 31.25
+      }
+    }
+  },
+  "reprogram": {
+    "source": "qwen",
+    "quote": {
+      "part": {
+        "name": "法兰安装板",
+        "material": "al6061",
+        "precision": "standard",
+        "finish": "anodize",
+        "length": 120,
+        "width": 80,
+        "height": 24,
+        "quantity": 10,
+        "removalPct": 24,
+        "holes": 5,
+        "setups": 2,
+        "allowance": 2,
+        "pricePerKg": 28,
+        "ratePerHour": 120,
+        "markupPct": 20,
+        "wearRules": [],
+        "machineType": "vmc",
+        "machineMode": "auto",
+        "machineBudget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "inspection": {
+          "items": [
+            "appearance",
+            "dimensions"
+          ],
+          "samplePct": 20,
+          "ratePerHour": 90,
+          "mode": "auto"
+        },
+        "logistics": {
+          "method": "carton",
+          "distanceKm": 300,
+          "ratePerKgKm": 0.01,
+          "mode": "auto"
+        },
+        "defect": {
+          "mode": "auto"
+        },
+        "recovery": {
+          "mode": "auto",
+          "ratePct": 80,
+          "pricePerKg": 10
+        },
+        "recoveryRule": {
+          "material": "al6061",
+          "samples": 1,
+          "theoreticalKg": 33.3580032,
+          "actualWeightKg": 25,
+          "actualAmount": 300
+        }
+      },
+      "operations": [
+        {
+          "kind": "roughing",
+          "setup": 1,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 24,
+            "direction": "length",
+            "layers": 2,
+            "passesPerLayer": 3,
+            "passes": 6,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceRough",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 1.2,
+            "stockMm": 1.7
+          },
+          "lengthMm": 984,
+          "feedMmMin": 800,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 1.23
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 20,
+            "direction": "length",
+            "layers": 1,
+            "passesPerLayer": 4,
+            "passes": 4,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceFinish",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 0.4,
+            "stockMm": 0.3
+          },
+          "lengthMm": 656,
+          "feedMmMin": 500,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 1.312
+        },
+        {
+          "kind": "roughing",
+          "setup": 1,
+          "geometry": {
+            "mode": "profile",
+            "radiusMm": 12,
+            "finishAllowanceMm": 0.3,
+            "toolDiameterMm": 12,
+            "stepdownMm": 9,
+            "stepoverMm": 1.2,
+            "radialStockMm": 1.7,
+            "layers": 3,
+            "passesPerLayer": 2,
+            "passes": 6,
+            "perimeterMm": 379.398224,
+            "layerLengthMm": 841.106175
+          },
+          "match": {
+            "operation": "profileRough",
+            "diameterMm": 12,
+            "mode": "exact",
+            "requestedMm": 12,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 2523.318525,
+          "feedMmMin": 600,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 4.205530875
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "profile",
+            "radiusMm": 12,
+            "finishAllowanceMm": 0.3,
+            "toolDiameterMm": 12,
+            "stepdownMm": 24,
+            "stepoverMm": 0.3,
+            "radialStockMm": 0.3,
+            "layers": 1,
+            "passesPerLayer": 1,
+            "passes": 1,
+            "perimeterMm": 379.398224,
+            "layerLengthMm": 417.097336
+          },
+          "match": {
+            "operation": "profileFinish",
+            "diameterMm": 12,
+            "mode": "exact",
+            "requestedMm": 12,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 417.097336,
+          "feedMmMin": 430,
+          "toolChangeSec": 4.5,
+          "rapidSec": 4.5,
+          "auxSec": 9,
+          "cutMin": 0.9699938047
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "chamfer",
+            "edge": "top",
+            "radiusMm": 12,
+            "chamferMm": 1,
+            "perimeterMm": 379.398224,
+            "passes": 1
+          },
+          "match": {
+            "operation": "chamfer",
+            "diameterMm": 10,
+            "mode": "exact",
+            "requestedMm": 10,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 379.398224,
+          "feedMmMin": 350,
+          "toolChangeSec": 3,
+          "rapidSec": 3,
+          "auxSec": 6,
+          "cutMin": 1.0839949257
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "A",
+            "diameterMm": 9,
+            "depthMm": 24,
+            "through": true,
+            "count": 4,
+            "method": "axial",
+            "fromDiameterMm": 0,
+            "passes": 1
+          },
+          "match": {
+            "operation": "drill",
+            "diameterMm": 9,
+            "mode": "exact",
+            "requestedMm": 9,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 96,
+          "feedMmMin": 213,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.4507042254
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "A",
+            "diameterMm": 16,
+            "depthMm": 9,
+            "through": false,
+            "count": 4,
+            "method": "axial",
+            "fromDiameterMm": 9,
+            "passes": 1
+          },
+          "match": {
+            "operation": "counterbore",
+            "diameterMm": 16,
+            "mode": "exact",
+            "requestedMm": 16,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 36,
+          "feedMmMin": 152,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.2368421053
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 42,
+            "depthMm": 24,
+            "through": true,
+            "count": 1,
+            "method": "axial",
+            "fromDiameterMm": 0,
+            "passes": 1
+          },
+          "match": {
+            "operation": "drill",
+            "diameterMm": 42,
+            "mode": "exact",
+            "requestedMm": 42,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 24,
+          "feedMmMin": 114,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.2105263158
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 54,
+            "depthMm": 6,
+            "through": false,
+            "count": 1,
+            "method": "boring",
+            "fromDiameterMm": 42,
+            "passes": 3,
+            "radialStepMm": 2
+          },
+          "match": {
+            "operation": "bore",
+            "diameterMm": 54,
+            "mode": "exact",
+            "requestedMm": 54,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 18,
+          "feedMmMin": 96,
+          "toolChangeSec": 5,
+          "rapidSec": 5,
+          "auxSec": 10,
+          "cutMin": 0.1875
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 64,
+            "depthMm": 2,
+            "through": false,
+            "count": 1,
+            "method": "boring",
+            "fromDiameterMm": 54,
+            "passes": 3,
+            "radialStepMm": 2
+          },
+          "match": {
+            "operation": "bore",
+            "diameterMm": 64,
+            "mode": "exact",
+            "requestedMm": 64,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 6,
+          "feedMmMin": 86,
+          "toolChangeSec": 5,
+          "rapidSec": 5,
+          "auxSec": 10,
+          "cutMin": 0.0697674419
+        },
+        {
+          "kind": "roughing",
+          "setup": 2,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 24,
+            "direction": "length",
+            "layers": 2,
+            "passesPerLayer": 3,
+            "passes": 6,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceRough",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 1.2,
+            "stockMm": 1.7
+          },
+          "lengthMm": 984,
+          "feedMmMin": 800,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 1.23
+        },
+        {
+          "kind": "finishing",
+          "setup": 2,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 20,
+            "direction": "length",
+            "layers": 1,
+            "passesPerLayer": 4,
+            "passes": 4,
+            "passLengthMm": 164
+          },
+          "match": {
+            "operation": "faceFinish",
+            "diameterMm": 40,
+            "mode": "exact",
+            "requestedMm": 40,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73",
+            "stepdownMm": 0.4,
+            "stockMm": 0.3
+          },
+          "lengthMm": 656,
+          "feedMmMin": 500,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 1.312
+        },
+        {
+          "kind": "finishing",
+          "setup": 2,
+          "geometry": {
+            "mode": "chamfer",
+            "edge": "bottom",
+            "radiusMm": 12,
+            "chamferMm": 1,
+            "perimeterMm": 379.398224,
+            "passes": 1
+          },
+          "match": {
+            "operation": "chamfer",
+            "diameterMm": 10,
+            "mode": "exact",
+            "requestedMm": 10,
+            "material": "al6061",
+            "revision": "a5fcd19f6b73"
+          },
+          "lengthMm": 379.398224,
+          "feedMmMin": 350,
+          "toolChangeSec": 3,
+          "rapidSec": 3,
+          "auxSec": 6,
+          "cutMin": 1.0839949257
+        }
+      ],
+      "time": {
+        "programmingMin": 27.8,
+        "setupMin": 24,
+        "handlingMin": 2.3315,
+        "roughingMin": 6.665530875,
+        "finishingMin": 5.7619836561,
+        "drillingMin": 1.1553400883,
+        "toolChangeMin": 0.975,
+        "rapidMin": 0.975,
+        "auxMin": 1.95,
+        "cycleMin": 17.8643546193,
+        "totalMin": 230.4435461934,
+        "inspectionMin": 5,
+        "combinedMin": 235.4435461934
+      },
+      "cost": {
+        "material": 190.75,
+        "machining": 460.89,
+        "finish": 86.4,
+        "wear": 62.99,
+        "inspection": 7.5,
+        "packaging": 13.76,
+        "freight": 15.6,
+        "scrap": 13.08,
+        "rework": 5.71,
+        "markup": 171.34,
+        "subtotal": 856.68,
+        "total": 1028.02,
+        "unit": 102.8,
+        "recovery": 29.74
+      },
+      "stock": {
+        "length": 124,
+        "width": 84,
+        "height": 28,
+        "weightKg": 0.7874496,
+        "netWeightKg": 0.4727808,
+        "removedCm3": 116.544
+      },
+      "programming": {
+        "complexity": "medium",
+        "operationCount": 13,
+        "setups": 2,
+        "precision": "standard",
+        "complexityName": "中等",
+        "precisionName": "标准",
+        "precisionFactor": 1,
+        "estimatedCount": false,
+        "baseMin": 27.8,
+        "factor": 1,
+        "samples": 0,
+        "minutes": 27.8
+      },
+      "defectCost": {
+        "material": "al6061",
+        "precision": "standard",
+        "complexity": "medium",
+        "setups": 2,
+        "operations": {
+          "faceRough": 2,
+          "faceFinish": 2,
+          "profileRough": 1,
+          "profileFinish": 1,
+          "drill": 2,
+          "counterbore": 1,
+          "bore": 2,
+          "chamfer": 2
+        },
+        "ruleKey": "al6061/standard/medium/2/2/2/1/1/2/1/2/2/0/0/0/0",
+        "materialName": "6061 铝合金",
+        "complexityName": "中等",
+        "precisionName": "标准",
+        "estimated": false,
+        "operationCount": 13,
+        "operationSummary": "粗面铣×2、精面铣×2、粗轮廓×1、精轮廓×1、钻孔×2、锪沉孔×1、镗孔×2、倒角×2",
+        "source": "budget",
+        "samples": 0,
+        "producedCount": 0,
+        "scrapCount": 0,
+        "reworkCount": 0,
+        "yieldPct": 98,
+        "firstPassPct": 94,
+        "scrapPct": 2,
+        "reworkPct": 4,
+        "expectedScrap": 0.2040816327,
+        "expectedRework": 0.4081632653,
+        "scrapUnitCost": 64.0767092386,
+        "scrapMin": 3.645786657,
+        "scrapMaterial": 4.5,
+        "scrapWear": 1.29,
+        "scrapMachining": 7.29,
+        "reworkMin": 2.8571428571,
+        "billableReworkMin": 2.8571428571,
+        "reworkMachineCost": 5.71,
+        "reworkOtherCost": 0
+      },
+      "logisticsCost": {
+        "method": "carton",
+        "methodName": "纸箱",
+        "sizeMm": [
+          300,
+          200,
+          140
+        ],
+        "oversized": false,
+        "piecesPerBox": 16,
+        "boxCount": 1,
+        "netKg": 4.727808,
+        "packagingKg": 0.472,
+        "grossKg": 5.199808,
+        "volumetricKg": 1.4,
+        "billableKg": 5.2,
+        "boxPrice": 8,
+        "areaM2": 0.288,
+        "areaPrice": 20,
+        "basePackaging": 13.76,
+        "distanceKm": 300,
+        "distanceBand": "超过 100 至 500 km",
+        "kgKm": 1560,
+        "source": "budget",
+        "ratePerKgKm": 0.01,
+        "packagingFactor": 1,
+        "packagingSamples": 0,
+        "freightSamples": 0
+      },
+      "inspectionCost": {
+        "source": "budget",
+        "items": [
+          {
+            "id": "appearance",
+            "name": "外观",
+            "minutes": 0.5
+          },
+          {
+            "id": "dimensions",
+            "name": "尺寸",
+            "minutes": 1.5
+          }
+        ],
+        "ratePerHour": 90,
+        "baseMinPerPiece": 2.5,
+        "complexityFactor": 1.25,
+        "precisionFactor": 1,
+        "complexity": "medium",
+        "complexityName": "中等",
+        "precision": "standard",
+        "precisionName": "标准",
+        "samplePct": 20,
+        "sampleCount": 2,
+        "minPerPiece": 2.5,
+        "minutes": 5,
+        "samples": 0
+      },
+      "machineCost": {
+        "machineType": "vmc",
+        "machineName": "立式加工中心",
+        "source": "budget",
+        "budget": {
+          "depreciation": 6000,
+          "labor": 9000,
+          "electricity": 3000,
+          "maintenance": 1200,
+          "effectiveHours": 160
+        },
+        "budgetCost": 19200,
+        "budgetRate": 120,
+        "ratePerHour": 120,
+        "samples": 0
+      },
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 50.84,
+            "lifeMin": 240,
+            "unitPrice": 120,
+            "consumption": 0.2118333333,
+            "cost": 25.42,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 51.755246797,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.2875291489,
+            "cost": 25.88,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 21.679898514,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.0903329105,
+            "cost": 5.42,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 4.507042254,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0300469484,
+            "cost": 1.22,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 2.368421053,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0131578947,
+            "cost": 1.18,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 2.105263158,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0140350877,
+            "cost": 2.65,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 1.875,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.0078125,
+            "cost": 0.84,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 0.697674419,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0029069767,
+            "cost": 0.37,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 135.828546195,
+        "consumption": 0.6576548002
+      },
+      "recoveryCost": {
+        "material": "al6061",
+        "materialName": "6061 铝合金",
+        "source": "actual",
+        "samples": 1,
+        "blankKg": 0.7874496,
+        "finishedKg": 0.4727808,
+        "chipKg": 3.146688,
+        "scrapKg": 0.160704,
+        "theoreticalKg": 3.307392,
+        "expectedScrap": 0.2040816327,
+        "ratePct": 74.94453385,
+        "pricePerKg": 12,
+        "recoveredKg": 2.47870952,
+        "revenue": 29.74,
+        "credit": 29.74,
+        "grossMaterial": 220.49,
+        "netMaterial": 190.75,
+        "capped": false
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "note": "法兰安装板千问样图。辅助时间均为模拟值，未进行机床实测。换刀、快移及装卸按 2 件合计，装夹调机按整批一次。",
+  "material": "al6061",
+  "pieces": 2,
+  "basis": "cut",
+  "measurements": [
+    {
+      "index": 0,
+      "toolChangeSec": 18,
+      "rapidSec": 16
+    },
+    {
+      "index": 10,
+      "toolChangeSec": 22,
+      "rapidSec": 20
+    },
+    {
+      "index": 2,
+      "toolChangeSec": 16,
+      "rapidSec": 24
+    }
+  ],
+  "handlingMin": 6,
+  "setupMin": 32,
+  "auxiliary": [
+    {
+      "kind": "toolChange",
+      "operation": "faceRough",
+      "diameterMm": 40,
+      "indices": [
+        0,
+        10
+      ],
+      "unit": "秒",
+      "estimated": 24,
+      "actual": 40,
+      "adjusted": 40,
+      "deviationPct": 66.6667,
+      "samples": 2
+    },
+    {
+      "kind": "rapid",
+      "operation": "faceRough",
+      "diameterMm": 40,
+      "indices": [
+        0,
+        10
+      ],
+      "unit": "秒",
+      "estimated": 24,
+      "actual": 36,
+      "adjusted": 36,
+      "deviationPct": 50,
+      "samples": 2
+    },
+    {
+      "kind": "toolChange",
+      "operation": "profileRough",
+      "diameterMm": 12,
+      "indices": [
+        2
+      ],
+      "unit": "秒",
+      "estimated": 12,
+      "actual": 16,
+      "adjusted": 16,
+      "deviationPct": 33.3333,
+      "samples": 1
+    },
+    {
+      "kind": "rapid",
+      "operation": "profileRough",
+      "diameterMm": 12,
+      "indices": [
+        2
+      ],
+      "unit": "秒",
+      "estimated": 12,
+      "actual": 24,
+      "adjusted": 24,
+      "deviationPct": 100,
+      "samples": 1
+    },
+    {
+      "kind": "handling",
+      "operation": null,
+      "diameterMm": null,
+      "indices": [],
+      "unit": "分钟",
+      "estimated": 4.663,
+      "actual": 6,
+      "adjusted": 6,
+      "deviationPct": 28.6725,
+      "samples": 1
+    },
+    {
+      "kind": "setup",
+      "operation": null,
+      "diameterMm": null,
+      "indices": [],
+      "unit": "分钟",
+      "estimated": 24,
+      "actual": 32,
+      "adjusted": 32,
+      "deviationPct": 33.3333,
+      "samples": 1
+    }
+  ],
+  "before": {
+    "revision": "a5fcd19f6b73",
+    "quantity": 10,
+    "cutMin": 13.5828546193,
+    "toolChangeMin": 0.975,
+    "rapidMin": 0.975,
+    "auxMin": 1.95,
+    "handlingMin": 2.3315,
+    "setupMin": 24,
+    "programmingMin": 27.8,
+    "cycleMin": 17.8643546193,
+    "totalMin": 230.4435461934,
+    "cost": {
+      "material": 220.49,
+      "machining": 460.89,
+      "finish": 86.4,
+      "subtotal": 767.78,
+      "markup": 153.56,
+      "total": 921.34,
+      "unit": 92.13
+    }
+  },
+  "after": {
+    "revision": "78901805f5a5",
+    "quantity": 10,
+    "cutMin": 13.5828546193,
+    "toolChangeMin": 1.1416666667,
+    "rapidMin": 1.175,
+    "auxMin": 2.3166666667,
+    "handlingMin": 3,
+    "setupMin": 32,
+    "programmingMin": 27.8,
+    "cycleMin": 18.899521286,
+    "totalMin": 248.7952128601,
+    "cost": {
+      "material": 220.49,
+      "machining": 497.59,
+      "finish": 86.4,
+      "subtotal": 804.48,
+      "markup": 160.9,
+      "total": 965.38,
+      "unit": 96.54
+    }
+  },
+  "quantityCheck": {
+    "quantity": 20,
+    "cutMin": 13.5828546193,
+    "toolChangeMin": 1.1416666667,
+    "rapidMin": 1.175,
+    "auxMin": 2.3166666667,
+    "handlingMin": 3,
+    "setupMin": 32,
+    "programmingMin": 27.8,
+    "cycleMin": 18.899521286,
+    "totalMin": 437.7904257202,
+    "cost": {
+      "material": 440.97,
+      "machining": 875.58,
+      "finish": 172.8,
+      "subtotal": 1489.35,
+      "markup": 297.87,
+      "total": 1787.22,
+      "unit": 89.36
+    }
+  }
+}

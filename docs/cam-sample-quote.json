@@ -1,0 +1,428 @@
+{
+  "source": "sample",
+  "programId": "FLANGE-120",
+  "programVersion": "R01",
+  "simulationId": "DEMO-001",
+  "machineId": "DEMO-VMC-01",
+  "programFingerprint": "18e6536917d58e0a0c350c0b4b3ee6092a4bafaf73f672518a4801922530b860",
+  "part": {
+    "name": "法兰安装板",
+    "material": "al6061",
+    "precision": "standard",
+    "finish": "anodize",
+    "length": 120,
+    "width": 80,
+    "height": 24,
+    "quantity": 10,
+    "removalPct": 24,
+    "holes": 5,
+    "setups": 2,
+    "allowance": 2,
+    "pricePerKg": 28,
+    "ratePerHour": 120,
+    "markupPct": 20,
+    "wearRules": [],
+    "machineType": "vmc",
+    "machineMode": "auto",
+    "machineBudget": {
+      "depreciation": 6000,
+      "labor": 9000,
+      "electricity": 3000,
+      "maintenance": 1200,
+      "effectiveHours": 160
+    },
+    "inspection": {
+      "items": [
+        "appearance",
+        "dimensions"
+      ],
+      "samplePct": 20,
+      "ratePerHour": 90,
+      "mode": "auto"
+    },
+    "logistics": {
+      "method": "carton",
+      "distanceKm": 300,
+      "ratePerKgKm": 0.01,
+      "mode": "auto"
+    },
+    "defect": {
+      "mode": "auto"
+    },
+    "recovery": {
+      "mode": "auto",
+      "ratePct": 80,
+      "pricePerKg": 10
+    },
+    "fixture": {
+      "type": "vise",
+      "mode": "auto"
+    }
+  },
+  "fixtureType": "vise",
+  "materialName": "6061 铝合金",
+  "precisionName": "标准",
+  "finishName": "阳极氧化",
+  "machineName": "立式加工中心",
+  "ratePerHour": 120,
+  "programmingRate": 120,
+  "time": {
+    "handlingMin": 1.1315,
+    "clampingMin": 0.7,
+    "flipMin": 0.5,
+    "setupMin": 16,
+    "firstArticleMin": 8,
+    "programmingMin": 27.8,
+    "roughingMin": 6.665530875,
+    "finishingMin": 5.7619836561,
+    "drillingMin": 1.1553400883,
+    "toolChangeMin": 0.975,
+    "rapidMin": 0.975,
+    "cycleMin": 17.8643546193,
+    "machineMin": 202.6435461934,
+    "totalMin": 230.4435461934,
+    "inspectionMin": 5,
+    "combinedMin": 235.4435461934
+  },
+  "stock": {
+    "length": 124,
+    "width": 84,
+    "height": 28,
+    "removedCm3": 116.544,
+    "weightKg": 0.7874496,
+    "netWeightKg": 0.4727808,
+    "purchaseWeightKg": 7.874496,
+    "pricePerKg": 28,
+    "utilizationPct": 100,
+    "extraLoss": 0,
+    "grossMaterial": 220.49,
+    "recovery": 26.46
+  },
+  "cost": {
+    "material": 194.03,
+    "machining": 405.29,
+    "finish": 86.4,
+    "programming": 55.6,
+    "wear": 62.99,
+    "inspection": 7.5,
+    "packaging": 13.76,
+    "freight": 15.6,
+    "scrap": 13.08,
+    "rework": 5.71,
+    "fixture": 5,
+    "markup": 172.99,
+    "subtotal": 864.96,
+    "total": 1037.95,
+    "unit": 103.8,
+    "recovery": 26.46,
+    "programmingPerPiece": 5.56
+  },
+  "tools": [
+    {
+      "toolName": "面铣刀",
+      "toolType": "faceMill",
+      "diameterMm": 40,
+      "toolNumber": "T01",
+      "operationNumbers": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "立铣刀",
+      "toolType": "endMill",
+      "diameterMm": 12,
+      "toolNumber": "T02",
+      "operationNumbers": [
+        3,
+        4
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "倒角刀",
+      "toolType": "chamfer",
+      "diameterMm": 10,
+      "toolNumber": "T03",
+      "operationNumbers": [
+        5,
+        13
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "钻头",
+      "toolType": "drill",
+      "diameterMm": 9,
+      "toolNumber": "T04",
+      "operationNumbers": [
+        6
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "锪孔刀",
+      "toolType": "counterbore",
+      "diameterMm": 16,
+      "toolNumber": "T05",
+      "operationNumbers": [
+        7
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "钻头",
+      "toolType": "drill",
+      "diameterMm": 42,
+      "toolNumber": "T06",
+      "operationNumbers": [
+        8
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "镗刀",
+      "toolType": "bore",
+      "diameterMm": 54,
+      "toolNumber": "T07",
+      "operationNumbers": [
+        9
+      ],
+      "estimated": false
+    },
+    {
+      "toolName": "镗刀",
+      "toolType": "bore",
+      "diameterMm": 64,
+      "toolNumber": "T08",
+      "operationNumbers": [
+        10
+      ],
+      "estimated": false
+    }
+  ],
+  "operations": [
+    {
+      "title": "粗铣平面",
+      "kind": "roughing",
+      "setup": 1,
+      "camOperation": "faceRough",
+      "toolType": "faceMill",
+      "diameterMm": 40,
+      "toolNumber": "T01",
+      "lengthMm": 984,
+      "feedMmMin": 800,
+      "cutMin": 1.23,
+      "toolChangeSec": 6,
+      "rapidSec": 6,
+      "auxSec": 12,
+      "totalMin": 1.43
+    },
+    {
+      "title": "精铣平面",
+      "kind": "finishing",
+      "setup": 1,
+      "camOperation": "faceFinish",
+      "toolType": "faceMill",
+      "diameterMm": 40,
+      "toolNumber": "T01",
+      "lengthMm": 656,
+      "feedMmMin": 500,
+      "cutMin": 1.312,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "totalMin": 1.4453333333
+    },
+    {
+      "title": "粗铣外轮廓",
+      "kind": "roughing",
+      "setup": 1,
+      "camOperation": "profileRough",
+      "toolType": "endMill",
+      "diameterMm": 12,
+      "toolNumber": "T02",
+      "lengthMm": 2523.318525,
+      "feedMmMin": 600,
+      "cutMin": 4.205530875,
+      "toolChangeSec": 6,
+      "rapidSec": 6,
+      "auxSec": 12,
+      "totalMin": 4.405530875
+    },
+    {
+      "title": "精铣外轮廓",
+      "kind": "finishing",
+      "setup": 1,
+      "camOperation": "profileFinish",
+      "toolType": "endMill",
+      "diameterMm": 12,
+      "toolNumber": "T02",
+      "lengthMm": 417.097336,
+      "feedMmMin": 430,
+      "cutMin": 0.9699938046511628,
+      "toolChangeSec": 4.5,
+      "rapidSec": 4.5,
+      "auxSec": 9,
+      "totalMin": 1.1199938047
+    },
+    {
+      "title": "倒角",
+      "kind": "finishing",
+      "setup": 1,
+      "camOperation": "chamfer",
+      "toolType": "chamfer",
+      "diameterMm": 10,
+      "toolNumber": "T03",
+      "lengthMm": 379.398224,
+      "feedMmMin": 350,
+      "cutMin": 1.0839949257142858,
+      "toolChangeSec": 3,
+      "rapidSec": 3,
+      "auxSec": 6,
+      "totalMin": 1.1839949257
+    },
+    {
+      "title": "钻孔",
+      "kind": "drilling",
+      "setup": 1,
+      "camOperation": "drill",
+      "toolType": "drill",
+      "diameterMm": 9,
+      "toolNumber": "T04",
+      "lengthMm": 96,
+      "feedMmMin": 213,
+      "cutMin": 0.4507042253521127,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "totalMin": 0.5840375587
+    },
+    {
+      "title": "锪沉孔",
+      "kind": "drilling",
+      "setup": 1,
+      "camOperation": "counterbore",
+      "toolType": "counterbore",
+      "diameterMm": 16,
+      "toolNumber": "T05",
+      "lengthMm": 36,
+      "feedMmMin": 152,
+      "cutMin": 0.23684210526315788,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "totalMin": 0.3701754386
+    },
+    {
+      "title": "钻孔",
+      "kind": "drilling",
+      "setup": 1,
+      "camOperation": "drill",
+      "toolType": "drill",
+      "diameterMm": 42,
+      "toolNumber": "T06",
+      "lengthMm": 24,
+      "feedMmMin": 114,
+      "cutMin": 0.21052631578947367,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "totalMin": 0.3438596491
+    },
+    {
+      "title": "镗孔",
+      "kind": "drilling",
+      "setup": 1,
+      "camOperation": "bore",
+      "toolType": "bore",
+      "diameterMm": 54,
+      "toolNumber": "T07",
+      "lengthMm": 18,
+      "feedMmMin": 96,
+      "cutMin": 0.1875,
+      "toolChangeSec": 5,
+      "rapidSec": 5,
+      "auxSec": 10,
+      "totalMin": 0.3541666667
+    },
+    {
+      "title": "镗孔",
+      "kind": "drilling",
+      "setup": 1,
+      "camOperation": "bore",
+      "toolType": "bore",
+      "diameterMm": 64,
+      "toolNumber": "T08",
+      "lengthMm": 6,
+      "feedMmMin": 86,
+      "cutMin": 0.06976744186046512,
+      "toolChangeSec": 5,
+      "rapidSec": 5,
+      "auxSec": 10,
+      "totalMin": 0.2364341085
+    },
+    {
+      "title": "粗铣平面",
+      "kind": "roughing",
+      "setup": 2,
+      "camOperation": "faceRough",
+      "toolType": "faceMill",
+      "diameterMm": 40,
+      "toolNumber": "T01",
+      "lengthMm": 984,
+      "feedMmMin": 800,
+      "cutMin": 1.23,
+      "toolChangeSec": 6,
+      "rapidSec": 6,
+      "auxSec": 12,
+      "totalMin": 1.43
+    },
+    {
+      "title": "精铣平面",
+      "kind": "finishing",
+      "setup": 2,
+      "camOperation": "faceFinish",
+      "toolType": "faceMill",
+      "diameterMm": 40,
+      "toolNumber": "T01",
+      "lengthMm": 656,
+      "feedMmMin": 500,
+      "cutMin": 1.312,
+      "toolChangeSec": 4,
+      "rapidSec": 4,
+      "auxSec": 8,
+      "totalMin": 1.4453333333
+    },
+    {
+      "title": "倒角",
+      "kind": "finishing",
+      "setup": 2,
+      "camOperation": "chamfer",
+      "toolType": "chamfer",
+      "diameterMm": 10,
+      "toolNumber": "T03",
+      "lengthMm": 379.398224,
+      "feedMmMin": 350,
+      "cutMin": 1.0839949257142858,
+      "toolChangeSec": 3,
+      "rapidSec": 3,
+      "auxSec": 6,
+      "totalMin": 1.1839949257
+    }
+  ],
+  "comparison": {
+    "referenceMin": 136.731,
+    "deviationPct": 48.21,
+    "review": true
+  },
+  "warnings": [
+    "表面处理按外形六面面积估算，并计入每批最低收费，请核对外协价格。"
+  ],
+  "previewId": "00a4a9b36b8a7a4dcda28e54b10f3221a0ef01675182d9bc6578e06ca90adb04",
+  "id": "CQ-94D9EE8125A0887C158D0753",
+  "createdAt": "2026-12-23T10:19:18.997Z"
+}

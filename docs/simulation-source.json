@@ -1,0 +1,107 @@
+{
+  "analysis": {
+    "fields": {
+      "name": "法兰安装板",
+      "length": 120,
+      "width": 80,
+      "height": 24,
+      "quantity": 10,
+      "removalPct": 24,
+      "holes": 5,
+      "setups": 2,
+      "material": "al6061",
+      "precision": "standard",
+      "finish": "anodize"
+    },
+    "notes": [
+      "外形尺寸120x80x24mm直接取自标题栏及视图标注。",
+      "总孔数5个包含中心通孔及四角沉孔，数据与标题栏一致。",
+      "去除率24%为标题栏明确标注的估算值。",
+      "装夹次数2次由标题栏指定。",
+      "材料6061铝合金及阳极氧化处理均源自标题栏信息。"
+    ]
+  },
+  "features": {
+    "source": "qwen",
+    "geometry": {
+      "cornerRadiusMm": 12,
+      "chamferMm": 1,
+      "holes": [
+        {
+          "x": 13,
+          "y": 13,
+          "levels": [
+            {
+              "diameterMm": 9,
+              "depthMm": 24
+            },
+            {
+              "diameterMm": 16,
+              "depthMm": 9
+            }
+          ]
+        },
+        {
+          "x": 107,
+          "y": 13,
+          "levels": [
+            {
+              "diameterMm": 9,
+              "depthMm": 24
+            },
+            {
+              "diameterMm": 16,
+              "depthMm": 9
+            }
+          ]
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "levels": [
+            {
+              "diameterMm": 42,
+              "depthMm": 24
+            },
+            {
+              "diameterMm": 54,
+              "depthMm": 6
+            },
+            {
+              "diameterMm": 64,
+              "depthMm": 2
+            }
+          ]
+        },
+        {
+          "x": 13,
+          "y": 67,
+          "levels": [
+            {
+              "diameterMm": 9,
+              "depthMm": 24
+            },
+            {
+              "diameterMm": 16,
+              "depthMm": 9
+            }
+          ]
+        },
+        {
+          "x": 107,
+          "y": 67,
+          "levels": [
+            {
+              "diameterMm": 9,
+              "depthMm": 24
+            },
+            {
+              "diameterMm": 16,
+              "depthMm": 9
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

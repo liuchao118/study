@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+project.private.config.json
+
+.local/
+/cnc-quote.zip
+/cnc-quote-next.zip
+/文档/*.pages

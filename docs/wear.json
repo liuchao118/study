@@ -1,0 +1,1523 @@
+{
+  "note": "千问法兰安装板示例图。模拟 10 件使用 Ø40 面铣刀 0.3 把，共 42 元。净切削时间按刀路计算，未使用真实刀耗记录。",
+  "record": {
+    "toolType": "faceMill",
+    "diameterMm": 40,
+    "pieces": 10,
+    "actualConsumption": 0.3,
+    "actualCost": 42
+  },
+  "measurement": {
+    "material": "al6061",
+    "toolType": "faceMill",
+    "diameterMm": 40,
+    "toolName": "面铣刀",
+    "pieces": 10,
+    "cutMin": 50.84,
+    "estimatedCutMin": 50.84,
+    "actualConsumption": 0.3,
+    "actualCost": 42,
+    "estimatedConsumption": 0.2118333333,
+    "estimatedCost": 25.42,
+    "samples": 1
+  },
+  "rules": [
+    {
+      "material": "al6061",
+      "toolType": "faceMill",
+      "diameterMm": 40,
+      "samples": 1,
+      "cutMin": 50.84,
+      "actualConsumption": 0.3,
+      "actualCost": 42
+    }
+  ],
+  "before": {
+    "quantity": 10,
+    "totalMin": 230.4435461934,
+    "wearCost": {
+      "groups": [
+        {
+          "material": "al6061",
+          "toolType": "faceMill",
+          "diameterMm": 40,
+          "toolName": "面铣刀",
+          "operationNumbers": [
+            1,
+            2,
+            11,
+            12
+          ],
+          "cutMinPerPiece": 5.084,
+          "estimated": false,
+          "cutMin": 50.84,
+          "lifeMin": 240,
+          "unitPrice": 120,
+          "consumption": 0.2118333333,
+          "cost": 25.42,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "endMill",
+          "diameterMm": 12,
+          "toolName": "立铣刀",
+          "operationNumbers": [
+            3,
+            4
+          ],
+          "cutMinPerPiece": 5.1755246797,
+          "estimated": false,
+          "cutMin": 51.755246797,
+          "lifeMin": 180,
+          "unitPrice": 90,
+          "consumption": 0.2875291489,
+          "cost": 25.88,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "chamfer",
+          "diameterMm": 10,
+          "toolName": "倒角刀",
+          "operationNumbers": [
+            5,
+            13
+          ],
+          "cutMinPerPiece": 2.1679898514,
+          "estimated": false,
+          "cutMin": 21.679898514,
+          "lifeMin": 240,
+          "unitPrice": 60,
+          "consumption": 0.0903329105,
+          "cost": 5.42,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "drill",
+          "diameterMm": 9,
+          "toolName": "钻头",
+          "operationNumbers": [
+            6
+          ],
+          "cutMinPerPiece": 0.4507042254,
+          "estimated": false,
+          "cutMin": 4.507042254,
+          "lifeMin": 150,
+          "unitPrice": 40.5,
+          "consumption": 0.0300469484,
+          "cost": 1.22,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "counterbore",
+          "diameterMm": 16,
+          "toolName": "锪孔刀",
+          "operationNumbers": [
+            7
+          ],
+          "cutMinPerPiece": 0.2368421053,
+          "estimated": false,
+          "cutMin": 2.368421053,
+          "lifeMin": 180,
+          "unitPrice": 90,
+          "consumption": 0.0131578947,
+          "cost": 1.18,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "drill",
+          "diameterMm": 42,
+          "toolName": "钻头",
+          "operationNumbers": [
+            8
+          ],
+          "cutMinPerPiece": 0.2105263158,
+          "estimated": false,
+          "cutMin": 2.105263158,
+          "lifeMin": 150,
+          "unitPrice": 189,
+          "consumption": 0.0140350877,
+          "cost": 2.65,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "bore",
+          "diameterMm": 54,
+          "toolName": "镗刀",
+          "operationNumbers": [
+            9
+          ],
+          "cutMinPerPiece": 0.1875,
+          "estimated": false,
+          "cutMin": 1.875,
+          "lifeMin": 240,
+          "unitPrice": 108,
+          "consumption": 0.0078125,
+          "cost": 0.84,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "bore",
+          "diameterMm": 64,
+          "toolName": "镗刀",
+          "operationNumbers": [
+            10
+          ],
+          "cutMinPerPiece": 0.0697674419,
+          "estimated": false,
+          "cutMin": 0.697674419,
+          "lifeMin": 240,
+          "unitPrice": 128,
+          "consumption": 0.0029069767,
+          "cost": 0.37,
+          "samples": 0
+        }
+      ],
+      "estimated": false,
+      "cutMin": 135.828546195,
+      "consumption": 0.6576548002
+    },
+    "cost": {
+      "material": 220.49,
+      "machining": 460.89,
+      "finish": 86.4,
+      "wear": 62.99,
+      "markup": 166.15,
+      "subtotal": 830.77,
+      "total": 996.92,
+      "unit": 99.69
+    }
+  },
+  "after": {
+    "quantity": 10,
+    "totalMin": 230.4435461934,
+    "wearCost": {
+      "groups": [
+        {
+          "material": "al6061",
+          "toolType": "faceMill",
+          "diameterMm": 40,
+          "toolName": "面铣刀",
+          "operationNumbers": [
+            1,
+            2,
+            11,
+            12
+          ],
+          "cutMinPerPiece": 5.084,
+          "estimated": false,
+          "cutMin": 50.84,
+          "lifeMin": 169.4666666667,
+          "unitPrice": 140,
+          "consumption": 0.3,
+          "cost": 42,
+          "samples": 1
+        },
+        {
+          "material": "al6061",
+          "toolType": "endMill",
+          "diameterMm": 12,
+          "toolName": "立铣刀",
+          "operationNumbers": [
+            3,
+            4
+          ],
+          "cutMinPerPiece": 5.1755246797,
+          "estimated": false,
+          "cutMin": 51.755246797,
+          "lifeMin": 180,
+          "unitPrice": 90,
+          "consumption": 0.2875291489,
+          "cost": 25.88,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "chamfer",
+          "diameterMm": 10,
+          "toolName": "倒角刀",
+          "operationNumbers": [
+            5,
+            13
+          ],
+          "cutMinPerPiece": 2.1679898514,
+          "estimated": false,
+          "cutMin": 21.679898514,
+          "lifeMin": 240,
+          "unitPrice": 60,
+          "consumption": 0.0903329105,
+          "cost": 5.42,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "drill",
+          "diameterMm": 9,
+          "toolName": "钻头",
+          "operationNumbers": [
+            6
+          ],
+          "cutMinPerPiece": 0.4507042254,
+          "estimated": false,
+          "cutMin": 4.507042254,
+          "lifeMin": 150,
+          "unitPrice": 40.5,
+          "consumption": 0.0300469484,
+          "cost": 1.22,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "counterbore",
+          "diameterMm": 16,
+          "toolName": "锪孔刀",
+          "operationNumbers": [
+            7
+          ],
+          "cutMinPerPiece": 0.2368421053,
+          "estimated": false,
+          "cutMin": 2.368421053,
+          "lifeMin": 180,
+          "unitPrice": 90,
+          "consumption": 0.0131578947,
+          "cost": 1.18,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "drill",
+          "diameterMm": 42,
+          "toolName": "钻头",
+          "operationNumbers": [
+            8
+          ],
+          "cutMinPerPiece": 0.2105263158,
+          "estimated": false,
+          "cutMin": 2.105263158,
+          "lifeMin": 150,
+          "unitPrice": 189,
+          "consumption": 0.0140350877,
+          "cost": 2.65,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "bore",
+          "diameterMm": 54,
+          "toolName": "镗刀",
+          "operationNumbers": [
+            9
+          ],
+          "cutMinPerPiece": 0.1875,
+          "estimated": false,
+          "cutMin": 1.875,
+          "lifeMin": 240,
+          "unitPrice": 108,
+          "consumption": 0.0078125,
+          "cost": 0.84,
+          "samples": 0
+        },
+        {
+          "material": "al6061",
+          "toolType": "bore",
+          "diameterMm": 64,
+          "toolName": "镗刀",
+          "operationNumbers": [
+            10
+          ],
+          "cutMinPerPiece": 0.0697674419,
+          "estimated": false,
+          "cutMin": 0.697674419,
+          "lifeMin": 240,
+          "unitPrice": 128,
+          "consumption": 0.0029069767,
+          "cost": 0.37,
+          "samples": 0
+        }
+      ],
+      "estimated": false,
+      "cutMin": 135.828546195,
+      "consumption": 0.7458214669
+    },
+    "cost": {
+      "material": 220.49,
+      "machining": 460.89,
+      "finish": 86.4,
+      "wear": 79.57,
+      "markup": 169.47,
+      "subtotal": 847.35,
+      "total": 1016.82,
+      "unit": 101.68
+    }
+  },
+  "smallBatch": {
+    "before": {
+      "quantity": 2,
+      "totalMin": 87.5287092387,
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 10.168,
+            "lifeMin": 240,
+            "unitPrice": 120,
+            "consumption": 0.0423666667,
+            "cost": 5.08,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 10.3510493594,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0575058298,
+            "cost": 5.18,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 4.3359797028,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.0180665821,
+            "cost": 1.08,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 0.9014084508,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0060093897,
+            "cost": 0.24,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 0.4736842106,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0026315789,
+            "cost": 0.24,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 0.4210526316,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0028070175,
+            "cost": 0.53,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 0.375,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.0015625,
+            "cost": 0.17,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 0.1395348838,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0005813953,
+            "cost": 0.07,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 27.165709239,
+        "consumption": 0.13153096
+      },
+      "cost": {
+        "material": 44.1,
+        "machining": 175.06,
+        "finish": 60,
+        "wear": 12.6,
+        "markup": 58.35,
+        "subtotal": 291.76,
+        "total": 350.11,
+        "unit": 175.06
+      }
+    },
+    "after": {
+      "quantity": 2,
+      "totalMin": 87.5287092387,
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 10.168,
+            "lifeMin": 169.4666666667,
+            "unitPrice": 140,
+            "consumption": 0.06,
+            "cost": 8.4,
+            "samples": 1
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 10.3510493594,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0575058298,
+            "cost": 5.18,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 4.3359797028,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.0180665821,
+            "cost": 1.08,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 0.9014084508,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0060093897,
+            "cost": 0.24,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 0.4736842106,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0026315789,
+            "cost": 0.24,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 0.4210526316,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0028070175,
+            "cost": 0.53,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 0.375,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.0015625,
+            "cost": 0.17,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 0.1395348838,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0005813953,
+            "cost": 0.07,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 27.165709239,
+        "consumption": 0.1491642933
+      },
+      "cost": {
+        "material": 44.1,
+        "machining": 175.06,
+        "finish": 60,
+        "wear": 15.91,
+        "markup": 59.01,
+        "subtotal": 295.07,
+        "total": 354.08,
+        "unit": 177.04
+      }
+    }
+  },
+  "largeBatch": {
+    "before": {
+      "quantity": 20,
+      "totalMin": 409.0870923869,
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 101.68,
+            "lifeMin": 240,
+            "unitPrice": 120,
+            "consumption": 0.4236666667,
+            "cost": 50.84,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 103.510493594,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.5750582977,
+            "cost": 51.76,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 43.359797028,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.180665821,
+            "cost": 10.84,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 9.014084508,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0600938967,
+            "cost": 2.43,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 4.736842106,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0263157895,
+            "cost": 2.37,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 4.210526316,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0280701754,
+            "cost": 5.31,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 3.75,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.015625,
+            "cost": 1.69,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 1.395348838,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0058139535,
+            "cost": 0.74,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 271.65709239,
+        "consumption": 1.3153096005
+      },
+      "cost": {
+        "material": 440.97,
+        "machining": 818.17,
+        "finish": 172.8,
+        "wear": 125.97,
+        "markup": 311.58,
+        "subtotal": 1557.91,
+        "total": 1869.49,
+        "unit": 93.47
+      }
+    },
+    "after": {
+      "quantity": 20,
+      "totalMin": 409.0870923869,
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 101.68,
+            "lifeMin": 169.4666666667,
+            "unitPrice": 140,
+            "consumption": 0.6,
+            "cost": 84,
+            "samples": 1
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 103.510493594,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.5750582977,
+            "cost": 51.76,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 43.359797028,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.180665821,
+            "cost": 10.84,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 9.014084508,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0600938967,
+            "cost": 2.43,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 4.736842106,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0263157895,
+            "cost": 2.37,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 4.210526316,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0280701754,
+            "cost": 5.31,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 3.75,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.015625,
+            "cost": 1.69,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 1.395348838,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0058139535,
+            "cost": 0.74,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 271.65709239,
+        "consumption": 1.4916429338
+      },
+      "cost": {
+        "material": 440.97,
+        "machining": 818.17,
+        "finish": 172.8,
+        "wear": 159.13,
+        "markup": 318.21,
+        "subtotal": 1591.07,
+        "total": 1909.28,
+        "unit": 95.46
+      }
+    }
+  },
+  "reprogram": {
+    "source": "qwen",
+    "quote": {
+      "part": {
+        "name": "法兰安装板",
+        "material": "al6061",
+        "precision": "standard",
+        "finish": "anodize",
+        "length": 120,
+        "width": 80,
+        "height": 24,
+        "quantity": 10,
+        "removalPct": 24,
+        "holes": 5,
+        "setups": 2,
+        "allowance": 2,
+        "pricePerKg": 28,
+        "ratePerHour": 120,
+        "markupPct": 20,
+        "wearRules": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "samples": 1,
+            "cutMin": 50.84,
+            "actualConsumption": 0.3,
+            "actualCost": 42
+          }
+        ]
+      },
+      "stock": {
+        "length": 124,
+        "width": 84,
+        "height": 28,
+        "weightKg": 0.7874496,
+        "netWeightKg": 0.4727808,
+        "removedCm3": 116.544
+      },
+      "programming": {
+        "complexity": "medium",
+        "operationCount": 13,
+        "setups": 2,
+        "precision": "standard",
+        "complexityName": "中等",
+        "precisionName": "标准",
+        "precisionFactor": 1,
+        "estimatedCount": false,
+        "baseMin": 27.8,
+        "factor": 1,
+        "samples": 0,
+        "minutes": 27.8
+      },
+      "operations": [
+        {
+          "kind": "roughing",
+          "setup": 1,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 24,
+            "direction": "length",
+            "layers": 2,
+            "passesPerLayer": 3,
+            "passes": 6,
+            "passLengthMm": 164
+          },
+          "lengthMm": 984,
+          "feedMmMin": 800,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 1.23,
+          "totalMin": 1.43
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 20,
+            "direction": "length",
+            "layers": 1,
+            "passesPerLayer": 4,
+            "passes": 4,
+            "passLengthMm": 164
+          },
+          "lengthMm": 656,
+          "feedMmMin": 500,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 1.312,
+          "totalMin": 1.4453333333
+        },
+        {
+          "kind": "roughing",
+          "setup": 1,
+          "geometry": {
+            "mode": "profile",
+            "radiusMm": 12,
+            "finishAllowanceMm": 0.3,
+            "toolDiameterMm": 12,
+            "stepdownMm": 9,
+            "stepoverMm": 1.2,
+            "radialStockMm": 1.7,
+            "layers": 3,
+            "passesPerLayer": 2,
+            "passes": 6,
+            "perimeterMm": 379.398224,
+            "layerLengthMm": 841.106175
+          },
+          "lengthMm": 2523.318525,
+          "feedMmMin": 600,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 4.205530875,
+          "totalMin": 4.405530875
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "profile",
+            "radiusMm": 12,
+            "finishAllowanceMm": 0.3,
+            "toolDiameterMm": 12,
+            "stepdownMm": 24,
+            "stepoverMm": 0.3,
+            "radialStockMm": 0.3,
+            "layers": 1,
+            "passesPerLayer": 1,
+            "passes": 1,
+            "perimeterMm": 379.398224,
+            "layerLengthMm": 417.097336
+          },
+          "lengthMm": 417.097336,
+          "feedMmMin": 430,
+          "toolChangeSec": 4.5,
+          "rapidSec": 4.5,
+          "auxSec": 9,
+          "cutMin": 0.9699938047,
+          "totalMin": 1.1199938047
+        },
+        {
+          "kind": "finishing",
+          "setup": 1,
+          "geometry": {
+            "mode": "chamfer",
+            "edge": "top",
+            "radiusMm": 12,
+            "chamferMm": 1,
+            "perimeterMm": 379.398224,
+            "passes": 1
+          },
+          "lengthMm": 379.398224,
+          "feedMmMin": 350,
+          "toolChangeSec": 3,
+          "rapidSec": 3,
+          "auxSec": 6,
+          "cutMin": 1.0839949257,
+          "totalMin": 1.1839949257
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "A",
+            "diameterMm": 9,
+            "depthMm": 24,
+            "through": true,
+            "count": 4,
+            "method": "axial",
+            "fromDiameterMm": 0,
+            "passes": 1
+          },
+          "lengthMm": 96,
+          "feedMmMin": 213,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.4507042254,
+          "totalMin": 0.5840375587
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "A",
+            "diameterMm": 16,
+            "depthMm": 9,
+            "through": false,
+            "count": 4,
+            "method": "axial",
+            "fromDiameterMm": 9,
+            "passes": 1
+          },
+          "lengthMm": 36,
+          "feedMmMin": 152,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.2368421053,
+          "totalMin": 0.3701754386
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 42,
+            "depthMm": 24,
+            "through": true,
+            "count": 1,
+            "method": "axial",
+            "fromDiameterMm": 0,
+            "passes": 1
+          },
+          "lengthMm": 24,
+          "feedMmMin": 114,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 0.2105263158,
+          "totalMin": 0.3438596491
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 54,
+            "depthMm": 6,
+            "through": false,
+            "count": 1,
+            "method": "boring",
+            "fromDiameterMm": 42,
+            "passes": 3,
+            "radialStepMm": 2
+          },
+          "lengthMm": 18,
+          "feedMmMin": 96,
+          "toolChangeSec": 5,
+          "rapidSec": 5,
+          "auxSec": 10,
+          "cutMin": 0.1875,
+          "totalMin": 0.3541666667
+        },
+        {
+          "kind": "drilling",
+          "setup": 1,
+          "geometry": {
+            "mode": "hole",
+            "group": "B",
+            "diameterMm": 64,
+            "depthMm": 2,
+            "through": false,
+            "count": 1,
+            "method": "boring",
+            "fromDiameterMm": 54,
+            "passes": 3,
+            "radialStepMm": 2
+          },
+          "lengthMm": 6,
+          "feedMmMin": 86,
+          "toolChangeSec": 5,
+          "rapidSec": 5,
+          "auxSec": 10,
+          "cutMin": 0.0697674419,
+          "totalMin": 0.2364341085
+        },
+        {
+          "kind": "roughing",
+          "setup": 2,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 24,
+            "direction": "length",
+            "layers": 2,
+            "passesPerLayer": 3,
+            "passes": 6,
+            "passLengthMm": 164
+          },
+          "lengthMm": 984,
+          "feedMmMin": 800,
+          "toolChangeSec": 6,
+          "rapidSec": 6,
+          "auxSec": 12,
+          "cutMin": 1.23,
+          "totalMin": 1.43
+        },
+        {
+          "kind": "finishing",
+          "setup": 2,
+          "geometry": {
+            "mode": "face",
+            "toolDiameterMm": 40,
+            "stepoverMm": 20,
+            "direction": "length",
+            "layers": 1,
+            "passesPerLayer": 4,
+            "passes": 4,
+            "passLengthMm": 164
+          },
+          "lengthMm": 656,
+          "feedMmMin": 500,
+          "toolChangeSec": 4,
+          "rapidSec": 4,
+          "auxSec": 8,
+          "cutMin": 1.312,
+          "totalMin": 1.4453333333
+        },
+        {
+          "kind": "finishing",
+          "setup": 2,
+          "geometry": {
+            "mode": "chamfer",
+            "edge": "bottom",
+            "radiusMm": 12,
+            "chamferMm": 1,
+            "perimeterMm": 379.398224,
+            "passes": 1
+          },
+          "lengthMm": 379.398224,
+          "feedMmMin": 350,
+          "toolChangeSec": 3,
+          "rapidSec": 3,
+          "auxSec": 6,
+          "cutMin": 1.0839949257,
+          "totalMin": 1.1839949257
+        }
+      ],
+      "time": {
+        "programmingMin": 27.8,
+        "setupMin": 24,
+        "handlingMin": 2.3315,
+        "roughingMin": 6.665530875,
+        "finishingMin": 5.7619836561,
+        "drillingMin": 1.1553400883,
+        "toolChangeMin": 0.975,
+        "rapidMin": 0.975,
+        "auxMin": 1.95,
+        "cycleMin": 17.8643546193,
+        "totalMin": 230.4435461934
+      },
+      "wearCost": {
+        "groups": [
+          {
+            "material": "al6061",
+            "toolType": "faceMill",
+            "diameterMm": 40,
+            "toolName": "面铣刀",
+            "operationNumbers": [
+              1,
+              2,
+              11,
+              12
+            ],
+            "cutMinPerPiece": 5.084,
+            "estimated": false,
+            "cutMin": 50.84,
+            "lifeMin": 169.4666666667,
+            "unitPrice": 140,
+            "consumption": 0.3,
+            "cost": 42,
+            "samples": 1
+          },
+          {
+            "material": "al6061",
+            "toolType": "endMill",
+            "diameterMm": 12,
+            "toolName": "立铣刀",
+            "operationNumbers": [
+              3,
+              4
+            ],
+            "cutMinPerPiece": 5.1755246797,
+            "estimated": false,
+            "cutMin": 51.755246797,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.2875291489,
+            "cost": 25.88,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "chamfer",
+            "diameterMm": 10,
+            "toolName": "倒角刀",
+            "operationNumbers": [
+              5,
+              13
+            ],
+            "cutMinPerPiece": 2.1679898514,
+            "estimated": false,
+            "cutMin": 21.679898514,
+            "lifeMin": 240,
+            "unitPrice": 60,
+            "consumption": 0.0903329105,
+            "cost": 5.42,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 9,
+            "toolName": "钻头",
+            "operationNumbers": [
+              6
+            ],
+            "cutMinPerPiece": 0.4507042254,
+            "estimated": false,
+            "cutMin": 4.507042254,
+            "lifeMin": 150,
+            "unitPrice": 40.5,
+            "consumption": 0.0300469484,
+            "cost": 1.22,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "counterbore",
+            "diameterMm": 16,
+            "toolName": "锪孔刀",
+            "operationNumbers": [
+              7
+            ],
+            "cutMinPerPiece": 0.2368421053,
+            "estimated": false,
+            "cutMin": 2.368421053,
+            "lifeMin": 180,
+            "unitPrice": 90,
+            "consumption": 0.0131578947,
+            "cost": 1.18,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "drill",
+            "diameterMm": 42,
+            "toolName": "钻头",
+            "operationNumbers": [
+              8
+            ],
+            "cutMinPerPiece": 0.2105263158,
+            "estimated": false,
+            "cutMin": 2.105263158,
+            "lifeMin": 150,
+            "unitPrice": 189,
+            "consumption": 0.0140350877,
+            "cost": 2.65,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 54,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              9
+            ],
+            "cutMinPerPiece": 0.1875,
+            "estimated": false,
+            "cutMin": 1.875,
+            "lifeMin": 240,
+            "unitPrice": 108,
+            "consumption": 0.0078125,
+            "cost": 0.84,
+            "samples": 0
+          },
+          {
+            "material": "al6061",
+            "toolType": "bore",
+            "diameterMm": 64,
+            "toolName": "镗刀",
+            "operationNumbers": [
+              10
+            ],
+            "cutMinPerPiece": 0.0697674419,
+            "estimated": false,
+            "cutMin": 0.697674419,
+            "lifeMin": 240,
+            "unitPrice": 128,
+            "consumption": 0.0029069767,
+            "cost": 0.37,
+            "samples": 0
+          }
+        ],
+        "estimated": false,
+        "cutMin": 135.828546195,
+        "consumption": 0.7458214669
+      },
+      "cost": {
+        "material": 220.49,
+        "machining": 460.89,
+        "finish": 86.4,
+        "wear": 79.57,
+        "markup": 169.47,
+        "subtotal": 847.35,
+        "total": 1016.82,
+        "unit": 101.68
+      }
+    }
+  }
+}

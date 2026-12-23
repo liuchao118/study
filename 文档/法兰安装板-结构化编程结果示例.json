@@ -1,0 +1,341 @@
+{
+  "purpose": "需求对照示例，复用旧版刀路估时。无真实 CAM 仿真、NC 审核或机床下发记录。null 表示待补或未发生。",
+  "source": {
+    "type": "legacy_toolpath_estimate",
+    "file": "../docs/fixture-source.json",
+    "runIndex": 0,
+    "usesDefaultCostRules": true,
+    "processLibraryRevision": "a5fcd19f6b73"
+  },
+  "identity": {
+    "taskId": null,
+    "drawingVersion": null,
+    "featureVersion": null,
+    "processVersion": null,
+    "programVersion": null,
+    "camResultId": null,
+    "machineId": null
+  },
+  "job": {
+    "name": "法兰安装板",
+    "material": "al6061",
+    "quantity": 10,
+    "machineTypeForCost": "vmc",
+    "fixtureTypeForCost": "vise",
+    "setupsPerPiece": 2
+  },
+  "stock": {
+    "shape": "rectangular",
+    "sizeMm": [
+      124,
+      84,
+      28
+    ],
+    "weightKgPerPiece": 0.7874496,
+    "netWeightKgPerPiece": 0.4727808,
+    "removedCm3PerPiece": 116.544
+  },
+  "timing": {
+    "source": "estimated",
+    "perPieceMin": {
+      "roughing": 6.665530875,
+      "finishing": 5.7619836561,
+      "holeMachining": 1.1553400883,
+      "toolChange": 0.975,
+      "nonCuttingRapid": 0.975,
+      "loadUnloadAndClampingLegacy": 2.3315,
+      "clamping": null,
+      "flip": null,
+      "cycle": 17.8643546193
+    },
+    "batchMin": {
+      "setupLegacy": 24,
+      "initialSetup": null,
+      "firstArticleDebug": null,
+      "programming": 27.8,
+      "inspection": 5,
+      "estimatedMachine": 202.643546193,
+      "camSimulatedMachine": null
+    },
+    "note": "单件节拍沿用原装卸合计，批次准备沿用装夹调机合计。翻面及首件调试尚未拆分，不用 0 代替，不与旧合计累加。"
+  },
+  "toolGroups": [
+    {
+      "groupId": 1,
+      "name": "面铣刀",
+      "type": "faceMill",
+      "diameterMm": 40,
+      "operationNumbers": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 2,
+      "name": "立铣刀",
+      "type": "endMill",
+      "diameterMm": 12,
+      "operationNumbers": [
+        3,
+        4
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 3,
+      "name": "倒角刀",
+      "type": "chamfer",
+      "diameterMm": 10,
+      "operationNumbers": [
+        5,
+        13
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 4,
+      "name": "钻头",
+      "type": "drill",
+      "diameterMm": 9,
+      "operationNumbers": [
+        6
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 5,
+      "name": "锪孔刀",
+      "type": "counterbore",
+      "diameterMm": 16,
+      "operationNumbers": [
+        7
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 6,
+      "name": "钻头",
+      "type": "drill",
+      "diameterMm": 42,
+      "operationNumbers": [
+        8
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 7,
+      "name": "镗刀",
+      "type": "bore",
+      "diameterMm": 54,
+      "operationNumbers": [
+        9
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    },
+    {
+      "groupId": 8,
+      "name": "镗刀",
+      "type": "bore",
+      "diameterMm": 64,
+      "operationNumbers": [
+        10
+      ],
+      "toolNumber": null,
+      "cuttingEdgeLengthMm": null,
+      "toolMaterial": null
+    }
+  ],
+  "operations": [
+    {
+      "sequence": 1,
+      "setup": 1,
+      "operation": "faceRough",
+      "kind": "roughing",
+      "toolGroupId": 1,
+      "cutMin": 1.23,
+      "toolChangeSec": 6,
+      "rapidSec": 6
+    },
+    {
+      "sequence": 2,
+      "setup": 1,
+      "operation": "faceFinish",
+      "kind": "finishing",
+      "toolGroupId": 1,
+      "cutMin": 1.312,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 3,
+      "setup": 1,
+      "operation": "profileRough",
+      "kind": "roughing",
+      "toolGroupId": 2,
+      "cutMin": 4.205530875,
+      "toolChangeSec": 6,
+      "rapidSec": 6
+    },
+    {
+      "sequence": 4,
+      "setup": 1,
+      "operation": "profileFinish",
+      "kind": "finishing",
+      "toolGroupId": 2,
+      "cutMin": 0.9699938047,
+      "toolChangeSec": 4.5,
+      "rapidSec": 4.5
+    },
+    {
+      "sequence": 5,
+      "setup": 1,
+      "operation": "chamfer",
+      "kind": "finishing",
+      "toolGroupId": 3,
+      "cutMin": 1.0839949257,
+      "toolChangeSec": 3,
+      "rapidSec": 3
+    },
+    {
+      "sequence": 6,
+      "setup": 1,
+      "operation": "drill",
+      "kind": "drilling",
+      "toolGroupId": 4,
+      "cutMin": 0.4507042254,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 7,
+      "setup": 1,
+      "operation": "counterbore",
+      "kind": "drilling",
+      "toolGroupId": 5,
+      "cutMin": 0.2368421053,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 8,
+      "setup": 1,
+      "operation": "drill",
+      "kind": "drilling",
+      "toolGroupId": 6,
+      "cutMin": 0.2105263158,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 9,
+      "setup": 1,
+      "operation": "bore",
+      "kind": "drilling",
+      "toolGroupId": 7,
+      "cutMin": 0.1875,
+      "toolChangeSec": 5,
+      "rapidSec": 5
+    },
+    {
+      "sequence": 10,
+      "setup": 1,
+      "operation": "bore",
+      "kind": "drilling",
+      "toolGroupId": 8,
+      "cutMin": 0.0697674419,
+      "toolChangeSec": 5,
+      "rapidSec": 5
+    },
+    {
+      "sequence": 11,
+      "setup": 2,
+      "operation": "faceRough",
+      "kind": "roughing",
+      "toolGroupId": 1,
+      "cutMin": 1.23,
+      "toolChangeSec": 6,
+      "rapidSec": 6
+    },
+    {
+      "sequence": 12,
+      "setup": 2,
+      "operation": "faceFinish",
+      "kind": "finishing",
+      "toolGroupId": 1,
+      "cutMin": 1.312,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 13,
+      "setup": 2,
+      "operation": "chamfer",
+      "kind": "finishing",
+      "toolGroupId": 3,
+      "cutMin": 1.0839949257,
+      "toolChangeSec": 3,
+      "rapidSec": 3
+    }
+  ],
+  "comparison": {
+    "basis": "(刀路预计机时－快速估计机时) ÷ 快速估计机时，含调机，不含编程和质检",
+    "quickMachineMin": 136.731,
+    "estimatedMachineMin": 202.643546193,
+    "deltaPct": 48.21,
+    "originalThresholdPct": 20,
+    "exceedsOriginalThreshold": true
+  },
+  "costCheckCny": {
+    "note": "仅用于验证旧账拆分。暂用相同费率，保留原成本加价，不另加管理费或税。",
+    "machineRatePerHour": 120,
+    "programmingRatePerHourAssumed": 120,
+    "legacyCombined": 460.89,
+    "machineBatch": 405.29,
+    "programmingBatch": 55.6,
+    "programmingPerPiece": 5.56,
+    "legacyGrossMaterial": 220.49,
+    "recoveryCredit": 26.46,
+    "legacyNetMaterial": 194.03,
+    "legacyUntaxedTotal": 1037.95
+  },
+  "formalQuote": {
+    "quoteId": null,
+    "quoteVersion": null,
+    "programVersion": null,
+    "machineMinSnapshot": null,
+    "rateVersion": null,
+    "confirmedAt": null,
+    "ready": false
+  },
+  "release": {
+    "camSimulationReportId": null,
+    "ncVersion": null,
+    "ncSimulationReportId": null,
+    "reviewer": null,
+    "approvedAt": null,
+    "dncReceiptId": null,
+    "eligible": false
+  },
+  "feedback": {
+    "actualMachineMin": null,
+    "completedCount": null,
+    "calibrationVersion": null
+  }
+}

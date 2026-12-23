@@ -1,0 +1,583 @@
+{
+  "ms": {
+    "analyze": 2578,
+    "program": 12441,
+    "quote": 2,
+    "face": 2,
+    "boring": 1
+  },
+  "adjusted": {
+    "face": {
+      "step": 1,
+      "key": "stepoverMm",
+      "before": 30,
+      "after": 15,
+      "passes": 4,
+      "totalMin": 200.914852,
+      "total": 850.46
+    },
+    "boring": {
+      "step": 8,
+      "key": "radialStepMm",
+      "before": 2,
+      "after": 1,
+      "passes": 6,
+      "totalMin": 202.9291377143,
+      "total": 855.3
+    }
+  },
+  "analyze": {
+    "fields": {
+      "name": "法兰安装板",
+      "length": 120,
+      "width": 80,
+      "height": 24,
+      "quantity": 10,
+      "removalPct": 24,
+      "holes": 5,
+      "setups": 2,
+      "material": "al6061",
+      "precision": "standard",
+      "finish": "anodize"
+    },
+    "notes": [
+      "外形尺寸120x80x24mm在图纸表格及视图标注中明确给出",
+      "总孔数5个包含中心通孔及4个角部沉孔组合",
+      "去除率24%为表格明确标注数据",
+      "材料6061铝合金、阳极氧化、标准精度均与表格内容一致",
+      "装夹次数明确标注为2次",
+      "中心孔结构包含Ø42通孔、Ø54深6台阶、Ø64深2台阶",
+      "角部特征为R12圆角、Ø9通孔及Ø16深9沉孔"
+    ]
+  },
+  "program": {
+    "source": "qwen",
+    "operations": [
+      {
+        "title": "粗铣顶面",
+        "detail": "装夹1，以底面为基准。使用面铣刀去除顶面毛坯余量至尺寸，保证平面度。",
+        "kind": "roughing",
+        "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 30 mm 向上取整。每层 3 道 × 1 层。每道含两端各半刀径，(124 + 50) × 3 = 522 mm。",
+        "setup": 1,
+        "feedMmMin": 700,
+        "auxSec": 15,
+        "geometry": {
+          "mode": "face",
+          "toolDiameterMm": 50,
+          "stepoverMm": 30,
+          "direction": "length",
+          "layers": 1,
+          "passesPerLayer": 3,
+          "passes": 3,
+          "passLengthMm": 174
+        },
+        "lengthMm": 522
+      },
+      {
+        "title": "精铣顶面",
+        "detail": "装夹1，以底面为基准。精修顶面至图纸尺寸，控制表面粗糙度与平面度。",
+        "kind": "finishing",
+        "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 10 mm 向上取整。每层 5 道 × 1 层。每道含两端各半刀径，(124 + 50) × 5 = 870 mm。",
+        "setup": 1,
+        "feedMmMin": 500,
+        "auxSec": 10,
+        "geometry": {
+          "mode": "face",
+          "toolDiameterMm": 50,
+          "stepoverMm": 10,
+          "direction": "length",
+          "layers": 1,
+          "passesPerLayer": 5,
+          "passes": 5,
+          "passLengthMm": 174
+        },
+        "lengthMm": 870
+      },
+      {
+        "title": "铣外形轮廓",
+        "detail": "装夹1，以底面和一侧边为基准。粗精加工外轮廓至尺寸，注意R12圆角连接。",
+        "kind": "roughing",
+        "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。",
+        "setup": 1,
+        "feedMmMin": 600,
+        "auxSec": 12,
+        "lengthMm": 379.398224
+      },
+      {
+        "title": "上缘倒角",
+        "detail": "装夹1，以顶面为基准。对外轮廓上边缘进行C1倒角加工。",
+        "kind": "finishing",
+        "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。沿外轮廓周向走刀，配合圆角半径进行倒角",
+        "setup": 1,
+        "feedMmMin": 300,
+        "auxSec": 8,
+        "lengthMm": 379.398224
+      },
+      {
+        "title": "安装孔 · 钻孔",
+        "detail": "孔组 A，核对孔位、孔型和深度基准。",
+        "kind": "drilling",
+        "basis": "孔组 A，Ø9 通孔，深度按成品厚度。轴向钻锪，每孔 1 次。24 mm × 4 孔 × 1 次 = 96 mm。",
+        "setup": 1,
+        "feedMmMin": 80,
+        "auxSec": 1.5,
+        "geometry": {
+          "mode": "hole",
+          "group": "A",
+          "diameterMm": 9,
+          "depthMm": 24,
+          "through": true,
+          "count": 4,
+          "method": "axial",
+          "fromDiameterMm": 0,
+          "passes": 1
+        },
+        "lengthMm": 96
+      },
+      {
+        "title": "安装孔 · 锪孔（第 2 级）",
+        "detail": "孔组 A，核对上一级孔径和同侧入口面深度。",
+        "kind": "drilling",
+        "basis": "孔组 A，Ø16，深度从同一入口面量取。轴向钻锪，每孔 1 次。9 mm × 4 孔 × 1 次 = 36 mm。",
+        "setup": 1,
+        "feedMmMin": 60,
+        "auxSec": 1,
+        "geometry": {
+          "mode": "hole",
+          "group": "A",
+          "diameterMm": 16,
+          "depthMm": 9,
+          "through": false,
+          "count": 4,
+          "method": "axial",
+          "fromDiameterMm": 9,
+          "passes": 1
+        },
+        "lengthMm": 36
+      },
+      {
+        "title": "中心通孔及台阶 · 钻孔",
+        "detail": "孔组 B，核对孔位、孔型和深度基准。",
+        "kind": "drilling",
+        "basis": "孔组 B，Ø42 通孔，深度按成品厚度。轴向钻锪，每孔 1 次。24 mm × 1 孔 × 1 次 = 24 mm。",
+        "setup": 1,
+        "feedMmMin": 100,
+        "auxSec": 3,
+        "geometry": {
+          "mode": "hole",
+          "group": "B",
+          "diameterMm": 42,
+          "depthMm": 24,
+          "through": true,
+          "count": 1,
+          "method": "axial",
+          "fromDiameterMm": 0,
+          "passes": 1
+        },
+        "lengthMm": 24
+      },
+      {
+        "title": "中心通孔及台阶 · 镗削（第 2 级）",
+        "detail": "孔组 B，核对上一级孔径和同侧入口面深度。",
+        "kind": "drilling",
+        "basis": "孔组 B，Ø54，深度从同一入口面量取。由 Ø42 扩至 Ø54，单边余量 6 mm ÷ 径向步距 2 mm，向上取整为每孔 3 次。6 mm × 1 孔 × 3 次 = 18 mm。",
+        "setup": 1,
+        "feedMmMin": 40,
+        "auxSec": 4,
+        "geometry": {
+          "mode": "hole",
+          "group": "B",
+          "diameterMm": 54,
+          "depthMm": 6,
+          "through": false,
+          "count": 1,
+          "method": "boring",
+          "fromDiameterMm": 42,
+          "passes": 3,
+          "radialStepMm": 2
+        },
+        "lengthMm": 18
+      },
+      {
+        "title": "中心通孔及台阶 · 镗削（第 3 级）",
+        "detail": "孔组 B，核对上一级孔径和同侧入口面深度。",
+        "kind": "drilling",
+        "basis": "孔组 B，Ø64，深度从同一入口面量取。由 Ø54 扩至 Ø64，单边余量 5 mm ÷ 径向步距 2 mm，向上取整为每孔 3 次。2 mm × 1 孔 × 3 次 = 6 mm。",
+        "setup": 1,
+        "feedMmMin": 30,
+        "auxSec": 3,
+        "geometry": {
+          "mode": "hole",
+          "group": "B",
+          "diameterMm": 64,
+          "depthMm": 2,
+          "through": false,
+          "count": 1,
+          "method": "boring",
+          "fromDiameterMm": 54,
+          "passes": 3,
+          "radialStepMm": 2
+        },
+        "lengthMm": 6
+      },
+      {
+        "title": "粗铣底面",
+        "detail": "装夹2，翻面以顶面为基准。使用面铣刀去除底面毛坯余量至尺寸。",
+        "kind": "roughing",
+        "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 30 mm 向上取整。每层 3 道 × 1 层。每道含两端各半刀径，(124 + 50) × 3 = 522 mm。",
+        "setup": 2,
+        "feedMmMin": 700,
+        "auxSec": 15,
+        "geometry": {
+          "mode": "face",
+          "toolDiameterMm": 50,
+          "stepoverMm": 30,
+          "direction": "length",
+          "layers": 1,
+          "passesPerLayer": 3,
+          "passes": 3,
+          "passLengthMm": 174
+        },
+        "lengthMm": 522
+      },
+      {
+        "title": "精铣底面",
+        "detail": "装夹2，翻面以顶面为基准。精修底面至图纸尺寸，保证厚度及平行度。",
+        "kind": "finishing",
+        "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 10 mm 向上取整。每层 5 道 × 1 层。每道含两端各半刀径，(124 + 50) × 5 = 870 mm。",
+        "setup": 2,
+        "feedMmMin": 500,
+        "auxSec": 10,
+        "geometry": {
+          "mode": "face",
+          "toolDiameterMm": 50,
+          "stepoverMm": 10,
+          "direction": "length",
+          "layers": 1,
+          "passesPerLayer": 5,
+          "passes": 5,
+          "passLengthMm": 174
+        },
+        "lengthMm": 870
+      },
+      {
+        "title": "下缘倒角",
+        "detail": "装夹2，以底面为基准。对外轮廓下边缘进行C1倒角加工。",
+        "kind": "finishing",
+        "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。沿外轮廓周向走刀，配合圆角半径进行倒角",
+        "setup": 2,
+        "feedMmMin": 300,
+        "auxSec": 8,
+        "lengthMm": 379.398224
+      }
+    ],
+    "code": "(工艺草稿 · 禁止直接上机)\n(SETUP <工件基准> <夹具> 装夹 1)\n(TOOL <待核刀具> 工步 1)\n(FACE <加工面> <平行走刀> <层深> 粗加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 2)\n(FACE <加工面> <平行走刀> <层深> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 3)\n(PROFILE <轮廓> <层深> <留量> 粗加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 4)\n(CHAMFER <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 5)\n(FOR_EACH <已核孔表>)\n(DRILL <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 6)\n(FOR_EACH <已核孔表>)\n(COUNTERBORE <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 7)\n(FOR_EACH <已核孔表>)\n(DRILL <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 8)\n(FOR_EACH <已核孔表>)\n(BORE <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 9)\n(FOR_EACH <已核孔表>)\n(BORE <孔型> <待核深度>)\n(END_FOR)\n(RETRACT <安全面>)\n(CHECK <本次装夹尺寸与余量>)\n(SETUP <工件基准> <夹具> 装夹 2)\n(TOOL <待核刀具> 工步 10)\n(FACE <加工面> <平行走刀> <层深> 粗加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 11)\n(FACE <加工面> <平行走刀> <层深> 精加工)\n(RETRACT <安全面>)\n(TOOL <待核刀具> 工步 12)\n(CHAMFER <轮廓> <层深> <留量> 精加工)\n(RETRACT <安全面>)\n(CHECK <成品尺寸>)\n(END)",
+    "warnings": [
+      "仅供工艺评审，禁止直接上机。须由编程员核实图纸、装夹、刀具及机床参数，完成仿真与试切。",
+      "中心孔Ø64深2mm的台阶深度极浅，加工时需注意刀具刚性，防止让刀或振纹。",
+      "中心孔Ø54深6mm与Ø64深2mm均为从顶面起算的深度，非相对深度，编程时需确认Z轴零点。",
+      "原图未标注中心孔Ø42/54/64的垂直度或位置度公差，报价按标准精度估算。",
+      "安装孔沉孔Ø16深9mm与通孔Ø9共用同一入口（顶面），已合并为一次轴向行程报价。",
+      "毛坯尺寸按124x84x28mm估算，实际需根据原材料规格调整余量。"
+    ],
+    "quote": {
+      "part": {
+        "name": "法兰安装板",
+        "material": "al6061",
+        "precision": "standard",
+        "finish": "anodize",
+        "length": 120,
+        "width": 80,
+        "height": 24,
+        "quantity": 10,
+        "removalPct": 24,
+        "holes": 5,
+        "setups": 2,
+        "allowance": 2,
+        "pricePerKg": 28,
+        "ratePerHour": 120,
+        "markupPct": 20
+      },
+      "stock": {
+        "length": 124,
+        "width": 84,
+        "height": 28,
+        "weightKg": 0.7874496,
+        "netWeightKg": 0.4727808,
+        "removedCm3": 116.544
+      },
+      "time": {
+        "programmingMin": 27.8,
+        "setupMin": 24,
+        "handlingMin": 2.3315,
+        "roughingMin": 2.1237589448,
+        "finishingMin": 6.0093214933,
+        "drillingMin": 2.69,
+        "auxMin": 1.5083333333,
+        "cycleMin": 14.6629137714,
+        "totalMin": 198.4291377143
+      },
+      "cost": {
+        "material": 220.49,
+        "machining": 396.86,
+        "finish": 86.4,
+        "markup": 140.75,
+        "subtotal": 703.75,
+        "total": 844.5,
+        "unit": 84.45
+      },
+      "warnings": [
+        "刀路长度、进给与辅助时间仅用于估价，请按实际 CAM 数据和机床节拍校准。",
+        "表面处理按外形六面面积估算，并计入每批最低收费，请核对外协价格。"
+      ],
+      "toolpath": {
+        "spec": {
+          "material": "al6061",
+          "length": 120,
+          "width": 80,
+          "height": 24,
+          "removalPct": 24,
+          "holes": 5,
+          "setups": 2,
+          "precision": "standard",
+          "finish": "anodize",
+          "allowance": 2
+        },
+        "operations": [
+          {
+            "title": "粗铣顶面",
+            "setup": 1,
+            "kind": "roughing",
+            "lengthMm": 522,
+            "feedMmMin": 700,
+            "auxSec": 15,
+            "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 30 mm 向上取整。每层 3 道 × 1 层。每道含两端各半刀径，(124 + 50) × 3 = 522 mm。",
+            "geometry": {
+              "mode": "face",
+              "toolDiameterMm": 50,
+              "stepoverMm": 30,
+              "direction": "length",
+              "layers": 1,
+              "passesPerLayer": 3,
+              "passes": 3,
+              "passLengthMm": 174
+            },
+            "cutMin": 0.7457142857,
+            "totalMin": 0.9957142857
+          },
+          {
+            "title": "精铣顶面",
+            "setup": 1,
+            "kind": "finishing",
+            "lengthMm": 870,
+            "feedMmMin": 500,
+            "auxSec": 10,
+            "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 10 mm 向上取整。每层 5 道 × 1 层。每道含两端各半刀径，(124 + 50) × 5 = 870 mm。",
+            "geometry": {
+              "mode": "face",
+              "toolDiameterMm": 50,
+              "stepoverMm": 10,
+              "direction": "length",
+              "layers": 1,
+              "passesPerLayer": 5,
+              "passes": 5,
+              "passLengthMm": 174
+            },
+            "cutMin": 1.74,
+            "totalMin": 1.9066666667
+          },
+          {
+            "title": "铣外形轮廓",
+            "setup": 1,
+            "kind": "roughing",
+            "lengthMm": 379.398224,
+            "feedMmMin": 600,
+            "auxSec": 12,
+            "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。",
+            "cutMin": 0.6323303733,
+            "totalMin": 0.8323303733
+          },
+          {
+            "title": "上缘倒角",
+            "setup": 1,
+            "kind": "finishing",
+            "lengthMm": 379.398224,
+            "feedMmMin": 300,
+            "auxSec": 8,
+            "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。沿外轮廓周向走刀，配合圆角半径进行倒角",
+            "cutMin": 1.2646607467,
+            "totalMin": 1.39799408
+          },
+          {
+            "title": "安装孔 · 钻孔",
+            "setup": 1,
+            "kind": "drilling",
+            "lengthMm": 96,
+            "feedMmMin": 80,
+            "auxSec": 1.5,
+            "basis": "孔组 A，Ø9 通孔，深度按成品厚度。轴向钻锪，每孔 1 次。24 mm × 4 孔 × 1 次 = 96 mm。",
+            "geometry": {
+              "mode": "hole",
+              "group": "A",
+              "diameterMm": 9,
+              "depthMm": 24,
+              "through": true,
+              "count": 4,
+              "method": "axial",
+              "fromDiameterMm": 0,
+              "passes": 1
+            },
+            "cutMin": 1.2,
+            "totalMin": 1.225
+          },
+          {
+            "title": "安装孔 · 锪孔（第 2 级）",
+            "setup": 1,
+            "kind": "drilling",
+            "lengthMm": 36,
+            "feedMmMin": 60,
+            "auxSec": 1,
+            "basis": "孔组 A，Ø16，深度从同一入口面量取。轴向钻锪，每孔 1 次。9 mm × 4 孔 × 1 次 = 36 mm。",
+            "geometry": {
+              "mode": "hole",
+              "group": "A",
+              "diameterMm": 16,
+              "depthMm": 9,
+              "through": false,
+              "count": 4,
+              "method": "axial",
+              "fromDiameterMm": 9,
+              "passes": 1
+            },
+            "cutMin": 0.6,
+            "totalMin": 0.6166666667
+          },
+          {
+            "title": "中心通孔及台阶 · 钻孔",
+            "setup": 1,
+            "kind": "drilling",
+            "lengthMm": 24,
+            "feedMmMin": 100,
+            "auxSec": 3,
+            "basis": "孔组 B，Ø42 通孔，深度按成品厚度。轴向钻锪，每孔 1 次。24 mm × 1 孔 × 1 次 = 24 mm。",
+            "geometry": {
+              "mode": "hole",
+              "group": "B",
+              "diameterMm": 42,
+              "depthMm": 24,
+              "through": true,
+              "count": 1,
+              "method": "axial",
+              "fromDiameterMm": 0,
+              "passes": 1
+            },
+            "cutMin": 0.24,
+            "totalMin": 0.29
+          },
+          {
+            "title": "中心通孔及台阶 · 镗削（第 2 级）",
+            "setup": 1,
+            "kind": "drilling",
+            "lengthMm": 18,
+            "feedMmMin": 40,
+            "auxSec": 4,
+            "basis": "孔组 B，Ø54，深度从同一入口面量取。由 Ø42 扩至 Ø54，单边余量 6 mm ÷ 径向步距 2 mm，向上取整为每孔 3 次。6 mm × 1 孔 × 3 次 = 18 mm。",
+            "geometry": {
+              "mode": "hole",
+              "group": "B",
+              "diameterMm": 54,
+              "depthMm": 6,
+              "through": false,
+              "count": 1,
+              "method": "boring",
+              "fromDiameterMm": 42,
+              "passes": 3,
+              "radialStepMm": 2
+            },
+            "cutMin": 0.45,
+            "totalMin": 0.5166666667
+          },
+          {
+            "title": "中心通孔及台阶 · 镗削（第 3 级）",
+            "setup": 1,
+            "kind": "drilling",
+            "lengthMm": 6,
+            "feedMmMin": 30,
+            "auxSec": 3,
+            "basis": "孔组 B，Ø64，深度从同一入口面量取。由 Ø54 扩至 Ø64，单边余量 5 mm ÷ 径向步距 2 mm，向上取整为每孔 3 次。2 mm × 1 孔 × 3 次 = 6 mm。",
+            "geometry": {
+              "mode": "hole",
+              "group": "B",
+              "diameterMm": 64,
+              "depthMm": 2,
+              "through": false,
+              "count": 1,
+              "method": "boring",
+              "fromDiameterMm": 54,
+              "passes": 3,
+              "radialStepMm": 2
+            },
+            "cutMin": 0.2,
+            "totalMin": 0.25
+          },
+          {
+            "title": "粗铣底面",
+            "setup": 2,
+            "kind": "roughing",
+            "lengthMm": 522,
+            "feedMmMin": 700,
+            "auxSec": 15,
+            "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 30 mm 向上取整。每层 3 道 × 1 层。每道含两端各半刀径，(124 + 50) × 3 = 522 mm。",
+            "geometry": {
+              "mode": "face",
+              "toolDiameterMm": 50,
+              "stepoverMm": 30,
+              "direction": "length",
+              "layers": 1,
+              "passesPerLayer": 3,
+              "passes": 3,
+              "passLengthMm": 174
+            },
+            "cutMin": 0.7457142857,
+            "totalMin": 0.9957142857
+          },
+          {
+            "title": "精铣底面",
+            "setup": 2,
+            "kind": "finishing",
+            "lengthMm": 870,
+            "feedMmMin": 500,
+            "auxSec": 10,
+            "basis": "沿毛坯长边面铣，横向覆盖 84 mm。首道覆盖刀径 50 mm，余宽按步距 10 mm 向上取整。每层 5 道 × 1 层。每道含两端各半刀径，(124 + 50) × 5 = 870 mm。",
+            "geometry": {
+              "mode": "face",
+              "toolDiameterMm": 50,
+              "stepoverMm": 10,
+              "direction": "length",
+              "layers": 1,
+              "passesPerLayer": 5,
+              "passes": 5,
+              "passLengthMm": 174
+            },
+            "cutMin": 1.74,
+            "totalMin": 1.9066666667
+          },
+          {
+            "title": "下缘倒角",
+            "setup": 2,
+            "kind": "finishing",
+            "lengthMm": 379.398224,
+            "feedMmMin": 300,
+            "auxSec": 8,
+            "basis": "按成品外形 120×80 mm，四角 R12 估算周长。379.398224×1 = 379.398224 mm。沿外轮廓周向走刀，配合圆角半径进行倒角",
+            "cutMin": 1.2646607467,
+            "totalMin": 1.39799408
+          }
+        ],
+        "lengthMm": 4102.194672,
+        "cutMin": 10.8230804381,
+        "auxMin": 1.5083333333
+      }
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "source": "sample",
+  "identity": {
+    "programId": "FLANGE-120",
+    "programVersion": "R01",
+    "simulationId": "DEMO-001",
+    "machineId": "DEMO-VMC-01"
+  },
+  "job": {
+    "name": "法兰安装板",
+    "material": "al6061",
+    "finishedSizeMm": [
+      120,
+      80,
+      24
+    ],
+    "setupsPerPiece": 2,
+    "holes": 5,
+    "machineType": "vmc",
+    "fixtureType": "vise"
+  },
+  "stock": {
+    "shape": "rectangular",
+    "sizeMm": [
+      124,
+      84,
+      28
+    ],
+    "removedCm3PerPiece": 116.544
+  },
+  "timing": {
+    "perPieceMin": {
+      "handling": 1.1315,
+      "clamping": 0.7,
+      "flip": 0.5
+    },
+    "batchMin": {
+      "initialSetup": 16,
+      "firstArticleDebug": 8,
+      "programming": 27.8
+    }
+  },
+  "toolGroups": [
+    {
+      "groupId": 1,
+      "type": "faceMill",
+      "diameterMm": 40,
+      "toolNumber": "T01"
+    },
+    {
+      "groupId": 2,
+      "type": "endMill",
+      "diameterMm": 12,
+      "toolNumber": "T02"
+    },
+    {
+      "groupId": 3,
+      "type": "chamfer",
+      "diameterMm": 10,
+      "toolNumber": "T03"
+    },
+    {
+      "groupId": 4,
+      "type": "drill",
+      "diameterMm": 9,
+      "toolNumber": "T04"
+    },
+    {
+      "groupId": 5,
+      "type": "counterbore",
+      "diameterMm": 16,
+      "toolNumber": "T05"
+    },
+    {
+      "groupId": 6,
+      "type": "drill",
+      "diameterMm": 42,
+      "toolNumber": "T06"
+    },
+    {
+      "groupId": 7,
+      "type": "bore",
+      "diameterMm": 54,
+      "toolNumber": "T07"
+    },
+    {
+      "groupId": 8,
+      "type": "bore",
+      "diameterMm": 64,
+      "toolNumber": "T08"
+    }
+  ],
+  "operations": [
+    {
+      "sequence": 1,
+      "setup": 1,
+      "kind": "roughing",
+      "operation": "faceRough",
+      "toolGroupId": 1,
+      "lengthMm": 984,
+      "feedMmMin": 800,
+      "toolChangeSec": 6,
+      "rapidSec": 6
+    },
+    {
+      "sequence": 2,
+      "setup": 1,
+      "kind": "finishing",
+      "operation": "faceFinish",
+      "toolGroupId": 1,
+      "lengthMm": 656,
+      "feedMmMin": 500,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 3,
+      "setup": 1,
+      "kind": "roughing",
+      "operation": "profileRough",
+      "toolGroupId": 2,
+      "lengthMm": 2523.318525,
+      "feedMmMin": 600,
+      "toolChangeSec": 6,
+      "rapidSec": 6
+    },
+    {
+      "sequence": 4,
+      "setup": 1,
+      "kind": "finishing",
+      "operation": "profileFinish",
+      "toolGroupId": 2,
+      "lengthMm": 417.097336,
+      "feedMmMin": 430,
+      "toolChangeSec": 4.5,
+      "rapidSec": 4.5
+    },
+    {
+      "sequence": 5,
+      "setup": 1,
+      "kind": "finishing",
+      "operation": "chamfer",
+      "toolGroupId": 3,
+      "lengthMm": 379.398224,
+      "feedMmMin": 350,
+      "toolChangeSec": 3,
+      "rapidSec": 3
+    },
+    {
+      "sequence": 6,
+      "setup": 1,
+      "kind": "drilling",
+      "operation": "drill",
+      "toolGroupId": 4,
+      "lengthMm": 96,
+      "feedMmMin": 213,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 7,
+      "setup": 1,
+      "kind": "drilling",
+      "operation": "counterbore",
+      "toolGroupId": 5,
+      "lengthMm": 36,
+      "feedMmMin": 152,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 8,
+      "setup": 1,
+      "kind": "drilling",
+      "operation": "drill",
+      "toolGroupId": 6,
+      "lengthMm": 24,
+      "feedMmMin": 114,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 9,
+      "setup": 1,
+      "kind": "drilling",
+      "operation": "bore",
+      "toolGroupId": 7,
+      "lengthMm": 18,
+      "feedMmMin": 96,
+      "toolChangeSec": 5,
+      "rapidSec": 5
+    },
+    {
+      "sequence": 10,
+      "setup": 1,
+      "kind": "drilling",
+      "operation": "bore",
+      "toolGroupId": 8,
+      "lengthMm": 6,
+      "feedMmMin": 86,
+      "toolChangeSec": 5,
+      "rapidSec": 5
+    },
+    {
+      "sequence": 11,
+      "setup": 2,
+      "kind": "roughing",
+      "operation": "faceRough",
+      "toolGroupId": 1,
+      "lengthMm": 984,
+      "feedMmMin": 800,
+      "toolChangeSec": 6,
+      "rapidSec": 6
+    },
+    {
+      "sequence": 12,
+      "setup": 2,
+      "kind": "finishing",
+      "operation": "faceFinish",
+      "toolGroupId": 1,
+      "lengthMm": 656,
+      "feedMmMin": 500,
+      "toolChangeSec": 4,
+      "rapidSec": 4
+    },
+    {
+      "sequence": 13,
+      "setup": 2,
+      "kind": "finishing",
+      "operation": "chamfer",
+      "toolGroupId": 3,
+      "lengthMm": 379.398224,
+      "feedMmMin": 350,
+      "toolChangeSec": 3,
+      "rapidSec": 3
+    }
+  ]
+}

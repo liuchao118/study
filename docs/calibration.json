@@ -1,0 +1,103 @@
+{
+  "note": "千问内置法兰板样图报价。工时输入均为模拟数据，包含快移换刀，未经机床实测。",
+  "pieces": 1,
+  "basis": "total",
+  "quantity": 10,
+  "measurements": [
+    {
+      "index": 0,
+      "actualMin": 1.7
+    },
+    {
+      "index": 10,
+      "actualMin": 1.78
+    },
+    {
+      "index": 2,
+      "actualMin": 5.2
+    },
+    {
+      "index": 5,
+      "actualMin": 0.7
+    }
+  ],
+  "groups": [
+    {
+      "material": "al6061",
+      "operation": "faceRough",
+      "name": "粗铣平面",
+      "diameterMm": 40,
+      "indices": [
+        0,
+        10
+      ],
+      "samples": 2,
+      "estimatedMin": 2.86,
+      "actualMin": 3.48,
+      "adjustedMin": 3.4799999998,
+      "deviationPct": 21.6783,
+      "oldFeedMmMin": 800,
+      "newFeedMmMin": 638.961039
+    },
+    {
+      "material": "al6061",
+      "operation": "profileRough",
+      "name": "粗铣外轮廓",
+      "diameterMm": 12,
+      "indices": [
+        2
+      ],
+      "samples": 1,
+      "estimatedMin": 4.405530875,
+      "actualMin": 5.2,
+      "adjustedMin": 5.2,
+      "deviationPct": 18.0334,
+      "oldFeedMmMin": 600,
+      "newFeedMmMin": 504.663705
+    },
+    {
+      "material": "al6061",
+      "operation": "drill",
+      "name": "钻孔",
+      "diameterMm": 9,
+      "indices": [
+        5
+      ],
+      "samples": 1,
+      "estimatedMin": 0.5840375587,
+      "actualMin": 0.7,
+      "adjustedMin": 0.699999999,
+      "deviationPct": 19.8553,
+      "oldFeedMmMin": 213,
+      "newFeedMmMin": 169.411765
+    }
+  ],
+  "before": {
+    "revision": "a5fcd19f6b73",
+    "cycleMin": 17.8643546193,
+    "totalMin": 230.4435461934,
+    "cost": {
+      "material": 220.49,
+      "machining": 460.89,
+      "finish": 86.4,
+      "markup": 153.56,
+      "subtotal": 767.78,
+      "total": 921.34,
+      "unit": 92.13
+    }
+  },
+  "after": {
+    "revision": "4d1c419d137d",
+    "cycleMin": 19.3947861845,
+    "totalMin": 245.7478618449,
+    "cost": {
+      "material": 220.49,
+      "machining": 491.5,
+      "finish": 86.4,
+      "markup": 159.68,
+      "subtotal": 798.39,
+      "total": 958.07,
+      "unit": 95.81
+    }
+  }
+}
